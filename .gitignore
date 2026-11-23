@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+.venv/
+.pytest_cache/
+
+# Local settings (copy .env.example to .env)
+.env
+
+# Kaggle data (download instructions in README.md)
+data/raw/
