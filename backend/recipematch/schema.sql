@@ -14,10 +14,12 @@ CREATE TABLE recipes (
     steps       JSONB   NOT NULL
 );
 
--- One row per distinct ingredient name as written in Food.com.
+-- One row per distinct ingredient name as written in Food.com. canonical is the normalized
+-- name, filled by recipematch.normalize after loading.
 CREATE TABLE ingredients (
-    id    INTEGER PRIMARY KEY,
-    name  TEXT    NOT NULL UNIQUE
+    id         INTEGER PRIMARY KEY,
+    name       TEXT    NOT NULL UNIQUE,
+    canonical  TEXT
 );
 
 -- The ingredients of each recipe, in their original order.

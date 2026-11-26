@@ -25,5 +25,7 @@ def test_default_is_used_without_variable_or_file(monkeypatch, tmp_path):
     assert load_settings(tmp_path / "absent.env").database_url == DEFAULT_DATABASE_URL
 
 
-def test_raw_data_folder_is_inside_the_repository():
-    assert load_settings().raw_dir == REPO_ROOT / "data" / "raw"
+def test_data_folders_are_inside_the_repository():
+    settings = load_settings()
+    assert settings.raw_dir == REPO_ROOT / "data" / "raw"
+    assert settings.lexicon_dir == REPO_ROOT / "data" / "lexicon"
