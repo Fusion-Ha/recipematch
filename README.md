@@ -70,10 +70,23 @@ Expected: `6A8136D1DA9E03396A9F52D72200B3FDDB8FE103F11E1496EFFCA30AC4E0539F` (23
    uv sync
    ```
 
+4. Load the recipes into the database (about 4 minutes; running it again rebuilds the same
+   tables):
+
+   ```powershell
+   uv run python -m recipematch.ingest
+   ```
+
+   Expected output: 231,637 rows read, 1 dropped (no name), 231,636 recipes loaded, 3,094 with
+   an invalid listed time (0 minutes or more than 24 hours, kept but never returned for a time
+   limit), 14,942 distinct ingredients and 2,096,572 recipe–ingredient rows. The table
+   definitions are in `backend/recipematch/schema.sql`.
+
 ## Configuration
 
 Settings are read from environment variables first and then from `.env` in the repository
-root. `DATABASE_URL` selects the database.
+root. `DATABASE_URL` selects the database, in the form
+`postgresql://user:password@host:port/database`.
 
 ## Tests
 

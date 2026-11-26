@@ -11,7 +11,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_DATABASE_URL = "postgresql+psycopg://recipematch:change-me@127.0.0.1:5432/recipematch"
+DEFAULT_DATABASE_URL = "postgresql://recipematch:change-me@127.0.0.1:5432/recipematch"
 
 
 @dataclass(frozen=True)
