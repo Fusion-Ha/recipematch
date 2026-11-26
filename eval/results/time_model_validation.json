@@ -1,0 +1,54 @@
+{
+  "seed": 42,
+  "split_sizes": {
+    "train": 159979,
+    "validation": 34281,
+    "test": 34282
+  },
+  "baseline_median_minutes": 40.0,
+  "baseline_validation_mae": 44.55,
+  "settings": [
+    {
+      "setting": {
+        "learning_rate": 0.1,
+        "max_iter": 200,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20
+      },
+      "validation_mae": 25.31
+    },
+    {
+      "setting": {
+        "learning_rate": 0.05,
+        "max_iter": 500,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20
+      },
+      "validation_mae": 25.34
+    },
+    {
+      "setting": {
+        "learning_rate": 0.1,
+        "max_iter": 300,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 50
+      },
+      "validation_mae": 25.08
+    },
+    {
+      "setting": {
+        "learning_rate": 0.05,
+        "max_iter": 600,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 100
+      },
+      "validation_mae": 25.01
+    }
+  ],
+  "chosen_setting": {
+    "learning_rate": 0.05,
+    "max_iter": 600,
+    "max_leaf_nodes": 63,
+    "min_samples_leaf": 100
+  }
+}

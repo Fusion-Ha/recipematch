@@ -1,7 +1,9 @@
 """Rule-based hard filter, applied before any ranking.
 
 safe_recipe_ids(conn, max_minutes, allergen_codes) returns the ids of the recipes that:
-1. have a valid listed time (time_valid) of at most max_minutes;
+1. have a valid listed time (time_valid) and an effective time of at most max_minutes. The
+   effective time is the larger of the listed and the estimated time (time model), so the
+   estimate can only make the rule stricter; before the model has run, the listed time is used;
 2. contain no ingredient with a declared allergen;
 3. when any allergen is declared, contain no ingredient whose allergen status is unknown
    (its canonical name is not in the checked allergen list).
@@ -17,7 +19,9 @@ import psycopg
 
 from recipematch.allergens import ALLERGEN_GROUPS, default_lexicon
 
-TIME_RULE = "SELECT id FROM recipes WHERE time_valid AND minutes <= %(max_minutes)s"
+TIME_RULE = (
+    "SELECT id FROM recipes WHERE time_valid AND COALESCE(effective_minutes, minutes) <= %(max_minutes)s"
+)
 # Recipes with an ingredient that is not allowed: it has a declared allergen, its status is
 # unknown, or it has no canonical name yet.
 NOT_ALLOWED = """

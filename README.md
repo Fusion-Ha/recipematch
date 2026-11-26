@@ -20,6 +20,8 @@ MAAI7102 Software Engineering and Programming, MBZUAI, Fall 2026.
 ```
 backend/             Python package `recipematch` and its tests (uv project, Python 3.12)
 data/lexicon/        checked word lists (synonyms.csv, allergen_lexicon.csv)
+data/models/         trained preparation-time model (time_model.joblib)
+eval/results/        evaluation results
 docker-compose.yml   PostgreSQL 16 database
 .env.example         configuration template
 ```
@@ -113,12 +115,55 @@ Both files change over time; the hashes identify the version used.
    few rows correct an original spelling that the rules merge wrongly, such as
    `fresh coriander,cilantro`.
 
+6. Estimate the preparation time of every recipe with the trained model in
+   `data/models/time_model.joblib` (about 45 seconds; run it again after every load):
+
+   ```powershell
+   uv run python -m recipematch.time_model predict
+   ```
+
+   Expected output: `estimates stored for 231,636 recipes`. It fills `estimated_minutes`, and
+   `effective_minutes` = the larger of the listed and the estimated time (only for recipes with
+   a valid listed time), which the time rule of the hard filter uses.
+
+## Preparation-time model
+
+A gradient-boosting regressor (scikit-learn `HistGradientBoostingRegressor`, absolute-error
+loss) estimates the typical listed time of a recipe from its steps and ingredients: the numbers
+of steps, ingredients and step words, counts of cooking-method words (bake, simmer, marinate,
+chill, overnight, slow cooker, …) and the durations written in the steps ("bake for 1 hour
+15 minutes" is 75 minutes). The listed time and the tags computed from it are not used as
+features.
+
+The 228,542 recipes with a valid listed time are split with seed 42 into train (159,979),
+validation (34,281) and test (34,282). The baseline always predicts the median training time
+(40 minutes).
+
+- Train: compares four settings on the validation split, logs each run in MLflow (stored in
+  `data/mlflow/`, not committed) and saves the best model (about 1 minute):
+
+  ```powershell
+  uv run python -m recipematch.time_model train
+  ```
+
+  Validation results are written to `eval/results/time_model_validation.json`: baseline MAE
+  44.55 minutes; the chosen setting reaches 25.01. To browse the runs:
+  `uv run mlflow ui --backend-store-uri sqlite:///../data/mlflow/mlflow.db`
+
+- Score: evaluates the saved model once on the test split and writes
+  `eval/results/time_model.json`:
+
+  ```powershell
+  uv run python -m recipematch.time_model score
+  ```
+
 ## Allergen list and hard filter
 
 `hard_filter.safe_recipe_ids(conn, max_minutes, allergen_codes)` returns the recipes that may
-be recommended. It is applied before any ranking and uses no model:
+be recommended. It is applied before any ranking, and no model score can let a recipe through:
 
-1. the listed time is valid and at most `max_minutes`;
+1. the listed time is valid and the effective time (the larger of the listed time and the
+   model's estimate; the listed time alone before step 6 has run) is at most `max_minutes`;
 2. no ingredient contains a declared allergen group;
 3. when any allergen is declared, no ingredient has an unknown allergen status.
 

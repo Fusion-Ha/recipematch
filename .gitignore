@@ -8,3 +8,6 @@ __pycache__/
 
 # Kaggle data (download instructions in README.md)
 data/raw/
+
+# MLflow run store, created by the time-model training
+data/mlflow/

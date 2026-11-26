@@ -42,6 +42,12 @@ def test_time_limit_is_inclusive_and_invalid_times_are_excluded(recipes):
     assert safe_recipe_ids(recipes, 30, (), LEXICON) == {1, 2, 3, 5}
 
 
+def test_estimated_time_above_the_limit_excludes_a_recipe(recipes):
+    recipes.execute("UPDATE recipes SET estimated_minutes = 40, effective_minutes = 40 WHERE id = 1")
+    assert 1 not in safe_recipe_ids(recipes, 30, (), LEXICON)
+    assert 1 in safe_recipe_ids(recipes, 40, (), LEXICON)
+
+
 def test_recipe_with_a_declared_allergen_is_excluded(recipes):
     assert 2 not in safe_recipe_ids(recipes, 60, {"milk"}, LEXICON)
     assert 2 in safe_recipe_ids(recipes, 60, {"eggs"}, LEXICON)
