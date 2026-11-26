@@ -19,7 +19,7 @@ MAAI7102 Software Engineering and Programming, MBZUAI, Fall 2026.
 
 ```
 backend/             Python package `recipematch` and its tests (uv project, Python 3.12)
-data/lexicon/        checked word lists (synonyms.csv)
+data/lexicon/        checked word lists (synonyms.csv, allergen_lexicon.csv)
 docker-compose.yml   PostgreSQL 16 database
 .env.example         configuration template
 ```
@@ -48,6 +48,18 @@ Get-FileHash data\raw\RAW_recipes.csv -Algorithm SHA256
 ```
 
 Expected: `6A8136D1DA9E03396A9F52D72200B3FDDB8FE103F11E1496EFFCA30AC4E0539F` (231,637 recipes).
+
+The 14 allergen groups and their English synonyms come from the Open Food Facts allergens
+taxonomy, downloaded on 2026-11-26. It is only needed for the allergen check list (see
+"Allergen list" below), not to run the app. Put both files in `data/raw/openfoodfacts/`:
+
+- `allergens.txt` from
+  https://raw.githubusercontent.com/openfoodfacts/openfoodfacts-server/main/taxonomies/allergens.txt
+  (SHA-256 `3CB999AEF8AFB573907455909A6BF7C635518E5C92713678CFC304EEEB6CE0F2`)
+- `allergens.json` from https://static.openfoodfacts.org/data/taxonomies/allergens.json
+  (SHA-256 `7C5EEB58EE22F9A38C1605DB4F121D6D670C4D199729A020CC7202EEE6C8219A`)
+
+Both files change over time; the hashes identify the version used.
 
 ## Setup
 
@@ -101,6 +113,36 @@ Expected: `6A8136D1DA9E03396A9F52D72200B3FDDB8FE103F11E1496EFFCA30AC4E0539F` (23
    few rows correct an original spelling that the rules merge wrongly, such as
    `fresh coriander,cilantro`.
 
+## Allergen list and hard filter
+
+`hard_filter.safe_recipe_ids(conn, max_minutes, allergen_codes)` returns the recipes that may
+be recommended. It is applied before any ranking and uses no model:
+
+1. the listed time is valid and at most `max_minutes`;
+2. no ingredient contains a declared allergen group;
+3. when any allergen is declared, no ingredient has an unknown allergen status.
+
+The 14 groups (codes as in Open Food Facts) are `gluten`, `crustaceans`, `eggs`, `fish`,
+`peanuts`, `soybeans`, `milk`, `nuts`, `celery`, `mustard`, `sesame-seeds`,
+`sulphur-dioxide-and-sulphites`, `lupin` and `molluscs`.
+
+`data/lexicon/allergen_lexicon.csv` lists, for each checked canonical ingredient name, every
+group it contains or may contain in common brands (for example `soy sauce,gluten;soybeans`),
+or `none`. A name that is not in the list has unknown status. The list covers 487 of the 500
+most common names, plus `ghee` and `pesto`. The other 13 (for example sausages, dressings and
+barbecue sauce, where fish, nuts or peanuts could be hidden) are left unknown on purpose.
+
+To see how many recipes can be returned when an allergen is declared, and to write the check
+list (the 500 most common names with the groups suggested by the taxonomy and their checked
+status):
+
+```powershell
+uv run python -m recipematch.allergens --check-list ..\data\raw\allergen_check.csv
+```
+
+Expected output: `checked ingredient names: 489` and `recipes with a known allergen status for
+every ingredient: 56,737 of 231,636`.
+
 ## Configuration
 
 Settings are read from environment variables first and then from `.env` in the repository
@@ -114,4 +156,7 @@ cd backend
 uv run pytest -q
 ```
 
-GitHub Actions runs the same tests on every push and pull request.
+The hard-filter tests need the database (setup step 2). They create their own temporary
+schema and remove it afterwards, so the loaded recipes are not changed; without a running
+database they are skipped. GitHub Actions runs all tests, with a PostgreSQL 16 service, on
+every push and pull request.
