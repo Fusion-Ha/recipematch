@@ -24,6 +24,11 @@ class Settings:
         """Folder with the downloaded Kaggle files."""
         return self.data_dir / "raw"
 
+    @property
+    def lexicon_dir(self) -> Path:
+        """Folder with the hand-checked word lists (committed to the repository)."""
+        return self.data_dir / "lexicon"
+
 
 def read_env_file(path: Path) -> dict[str, str]:
     """Parse KEY=VALUE lines from a .env file, ignoring blank lines and comments."""

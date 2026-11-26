@@ -19,6 +19,7 @@ MAAI7102 Software Engineering and Programming, MBZUAI, Fall 2026.
 
 ```
 backend/             Python package `recipematch` and its tests (uv project, Python 3.12)
+data/lexicon/        checked word lists (synonyms.csv)
 docker-compose.yml   PostgreSQL 16 database
 .env.example         configuration template
 ```
@@ -81,6 +82,24 @@ Expected: `6A8136D1DA9E03396A9F52D72200B3FDDB8FE103F11E1496EFFCA30AC4E0539F` (23
    an invalid listed time (0 minutes or more than 24 hours, kept but never returned for a time
    limit), 14,942 distinct ingredients and 2,096,572 recipe–ingredient rows. The table
    definitions are in `backend/recipematch/schema.sql`.
+
+5. Normalize the ingredient names (a few seconds; run it again after every load):
+
+   ```powershell
+   uv run python -m recipematch.normalize
+   ```
+
+   It fills `ingredients.canonical` with the same normalization that is applied to user input,
+   for example "2 large eggs, beaten" and "eggs" both become "egg". Expected output:
+   `synonyms applied: 145` and `canonical names: 13,241` (from the 14,942 distinct ingredient
+   names).
+
+   The synonyms come from `data/lexicon/synonyms.csv` (`variant,canonical`, for example
+   `garlic clove,garlic`). The list was made by checking the 500 most common normalized names
+   and their original spellings, which `--check-list FILE` writes to a CSV file. Two names are
+   merged only when they are the same item to buy (never when their allergens could differ). A
+   few rows correct an original spelling that the rules merge wrongly, such as
+   `fresh coriander,cilantro`.
 
 ## Configuration
 
