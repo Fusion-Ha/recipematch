@@ -6,8 +6,11 @@ docs/labelling_guidelines.md).
 
 from __future__ import annotations
 
+import csv
 import math
+from collections import Counter
 from collections.abc import Sequence
+from pathlib import Path
 
 from sklearn.metrics import cohen_kappa_score
 
@@ -53,3 +56,31 @@ def relative_difference(system: float, baseline: float) -> float | None:
     if baseline == 0:
         return None
     return (system - baseline) / baseline
+
+
+def summarize_usefulness(answers_csv: Path) -> dict:
+    """Summary of the usefulness check from eval/usefulness/answers.csv.
+
+    Each row is one recipe shown to one participant, with the answer "y" or "n" to "Would you
+    actually cook this?" and, for "n", a short reason. Returns the number of participants and
+    answers, the share of "yes" overall and per participant, and how often each reason was given.
+    """
+    answers: list[tuple[str, bool]] = []
+    reasons: Counter[str] = Counter()
+    with answers_csv.open(newline="", encoding="utf-8") as file:
+        for row in csv.DictReader(file):
+            said_yes = row["answer"].strip().lower().startswith("y")
+            answers.append((row["participant"].strip(), said_yes))
+            reason = row["reason"].strip().lower()
+            if not said_yes and reason:
+                reasons[reason] += 1
+    per_participant: dict[str, list[bool]] = {}
+    for participant, said_yes in answers:
+        per_participant.setdefault(participant, []).append(said_yes)
+    return {
+        "participants": len(per_participant),
+        "answers": len(answers),
+        "yes_share": sum(yes for _, yes in answers) / len(answers) if answers else 0.0,
+        "yes_share_per_participant": {p: sum(v) / len(v) for p, v in sorted(per_participant.items())},
+        "reasons_for_no": dict(reasons.most_common()),
+    }

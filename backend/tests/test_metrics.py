@@ -54,3 +54,23 @@ def test_agreement_needs_the_same_items():
 def test_relative_difference():
     assert relative_difference(0.66, 0.60) == pytest.approx(0.10)
     assert relative_difference(0.5, 0.0) is None
+
+
+def test_summarize_usefulness(tmp_path):
+    from recipematch.metrics import summarize_usefulness
+
+    answers = tmp_path / "answers.csv"
+    answers.write_text(
+        "participant,date,ingredients,max_minutes,allergens,rank,recipe_id,name,answer,reason\n"
+        "1,2026-11-28,egg,30,,1,10,a,y,\n"
+        "1,2026-11-28,egg,30,,2,11,b,n,Too many extra ingredients\n"
+        "2,2026-11-28,rice,20,milk,1,12,c,n,too many extra ingredients\n"
+        "2,2026-11-28,rice,20,milk,2,13,d,n,Not a meal\n",
+        encoding="utf-8",
+    )
+    summary = summarize_usefulness(answers)
+    assert summary["participants"] == 2
+    assert summary["answers"] == 4
+    assert summary["yes_share"] == 0.25
+    assert summary["yes_share_per_participant"] == {"1": 0.5, "2": 0.0}
+    assert summary["reasons_for_no"] == {"too many extra ingredients": 2, "not a meal": 1}
