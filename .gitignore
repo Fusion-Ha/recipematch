@@ -11,3 +11,7 @@ data/raw/
 
 # MLflow run store, created by the time-model training
 data/mlflow/
+
+# Web page
+frontend/node_modules/
+frontend/dist/
