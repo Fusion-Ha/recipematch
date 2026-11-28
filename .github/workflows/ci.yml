@@ -34,3 +34,29 @@ jobs:
         run: uv sync --locked
       - name: Run tests
         run: uv run pytest -q
+
+  # The web page must build.
+  frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install dependencies
+        run: npm install
+      - name: Build the page
+        run: npm run build
+
+  # The API and web images must build (the same images "docker compose up --build" starts).
+  docker:
+    runs-on: ubuntu-latest
+    env:
+      POSTGRES_PASSWORD: ci-only-password
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the images
+        run: docker compose build api web

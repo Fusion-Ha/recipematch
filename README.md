@@ -142,7 +142,8 @@ Both files change over time; the hashes identify the version used.
    It encodes every recipe ("name. Ingredients: normalized names") with the Sentence-Transformers
    model `all-MiniLM-L6-v2` on the CPU and saves the FAISS index, the recipe ids and a copy of
    the model in `data/index/` (not committed), so the app runs offline afterwards. The first run
-   downloads the model (about 90 MB, internet needed once); the build takes several minutes.
+   downloads the model (about 90 MB, internet needed once); encoding all recipes on the CPU
+   takes roughly 10 to 30 minutes, with no output until it finishes.
    Expected output: `recipes indexed: 231,636 ...`.
 
 8. Start everything (database, API and web page) from the repository root. The first build takes
@@ -252,5 +253,6 @@ uv run pytest -q
 
 The hard-filter tests need the database (setup step 2). They create their own temporary
 schema and remove it afterwards, so the loaded recipes are not changed; without a running
-database they are skipped. GitHub Actions runs all tests, with a PostgreSQL 16 service, on
+database they are skipped. GitHub Actions runs all tests with a PostgreSQL 16 service, builds the
+web page and builds the API and web Docker images on
 every push and pull request.
