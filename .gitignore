@@ -11,3 +11,6 @@ data/raw/
 
 # MLflow run store, created by the time-model training
 data/mlflow/
+
+# Search index and model copy, built by recipematch.embed_index
+data/index/
