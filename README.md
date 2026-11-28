@@ -19,10 +19,15 @@ MAAI7102 Software Engineering and Programming, MBZUAI, Fall 2026.
 
 ```
 backend/             Python package `recipematch` and its tests (uv project, Python 3.12)
+  recipematch/         embed_index.py (semantic search), bm25.py (baseline), rank.py (ranking),
+                       api.py (FastAPI), plus the data, allergen and time-model modules
+  Dockerfile           API image
+frontend/            React (Vite) web page; Dockerfile and nginx.conf for its image
 data/lexicon/        checked word lists (synonyms.csv, allergen_lexicon.csv)
 data/models/         trained preparation-time model (time_model.joblib)
+data/index/          search index and model copy built by embed_index (not committed)
 eval/results/        evaluation results
-docker-compose.yml   PostgreSQL 16 database
+docker-compose.yml   PostgreSQL 16 database, API and web page
 .env.example         configuration template
 ```
 
@@ -31,6 +36,8 @@ docker-compose.yml   PostgreSQL 16 database
 - Tested on Windows 11 Home (build 26200) with Docker Desktop 29.9.3 (Compose v5.7.1, WSL 2),
   uv 0.12.10 and Python 3.12.14.
 - Hardware used: AMD Ryzen AI 9 HX 370 (12 cores), 31 GB RAM. No GPU is needed.
+- Node.js (LTS, for example 26.13.1) is only needed to run the web page outside Docker; the
+  Docker image builds the page itself.
 - No paid APIs are required. A free Kaggle account is needed to download the dataset.
 
 Install Python 3.12 with uv if it is missing:
@@ -126,6 +133,46 @@ Both files change over time; the hashes identify the version used.
    `effective_minutes` = the larger of the listed and the estimated time (only for recipes with
    a valid listed time), which the time rule of the hard filter uses.
 
+7. Build the search index (still in `backend/`; run it again after steps 4 to 6 are repeated):
+
+   ```powershell
+   uv run python -m recipematch.embed_index
+   ```
+
+   It encodes every recipe ("name. Ingredients: normalized names") with the Sentence-Transformers
+   model `all-MiniLM-L6-v2` on the CPU and saves the FAISS index, the recipe ids and a copy of
+   the model in `data/index/` (not committed), so the app runs offline afterwards. The first run
+   downloads the model (about 90 MB, internet needed once); the build takes several minutes.
+   Expected output: `recipes indexed: 231,636 ...`.
+
+8. Start everything (database, API and web page) from the repository root. The first build takes
+   a few minutes:
+
+   ```powershell
+   cd ..
+   docker compose up --build
+   ```
+
+   Open http://localhost:8080 in a browser. Enter ingredients, choose a maximum time and any
+   allergens, and press Search. The API is also available at http://localhost:8000 (for example
+   http://localhost:8000/allergens). Stop with `Ctrl+C`, then `docker compose down`.
+
+   To run the API and the page without Docker (only the database stays in Docker), use two
+   terminals:
+
+   ```powershell
+   cd backend
+   uv run uvicorn recipematch.api:app
+   ```
+
+   ```powershell
+   cd frontend
+   npm install
+   npm run dev
+   ```
+
+   and open the address that `npm run dev` prints (http://localhost:5173).
+
 ## Preparation-time model
 
 A gradient-boosting regressor (scikit-learn `HistGradientBoostingRegressor`, absolute-error
@@ -192,7 +239,9 @@ every ingredient: 56,737 of 231,636`.
 
 Settings are read from environment variables first and then from `.env` in the repository
 root. `DATABASE_URL` selects the database, in the form
-`postgresql://user:password@host:port/database`.
+`postgresql://user:password@host:port/database`. With Docker Compose the API container builds
+its own `DATABASE_URL` for the `db` service from `POSTGRES_USER`, `POSTGRES_PASSWORD` and
+`POSTGRES_DB` in `.env`; passwords are never written in the compose file.
 
 ## Tests
 
