@@ -67,4 +67,6 @@ def recommend_recipes(
         results = recommend(conn, request.ingredients, request.max_minutes, request.allergens, k=TOP_K)
     except ValueError as error:  # a rule input the filter rejects
         raise HTTPException(status_code=422, detail=str(error)) from error
+    except FileNotFoundError as error:  # the search index has not been built yet
+        raise HTTPException(status_code=503, detail=str(error)) from error
     return {"results": results, "note": NOTE}

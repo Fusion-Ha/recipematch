@@ -126,3 +126,13 @@ def test_allergens_lists_the_14_groups(client):
     assert len(groups) == 14
     assert "milk" in {group["code"] for group in groups}
     assert all(group["name"] for group in groups)
+
+
+def test_missing_search_index_gives_503_with_the_build_command(client, monkeypatch):
+    def no_index(*args, **kwargs):
+        raise FileNotFoundError("no search index; build it with: uv run python -m recipematch.embed_index")
+
+    monkeypatch.setattr(api, "recommend", no_index)
+    response = client.post("/recommend", json={"ingredients": ["egg"], "max_minutes": 30, "allergens": []})
+    assert response.status_code == 503
+    assert "embed_index" in response.json()["detail"]
