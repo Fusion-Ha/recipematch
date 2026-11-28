@@ -205,3 +205,24 @@ The hard-filter tests need the database (setup step 2). They create their own te
 schema and remove it afterwards, so the loaded recipes are not changed; without a running
 database they are skipped. GitHub Actions runs all tests, with a PostgreSQL 16 service, on
 every push and pull request.
+
+## Evaluation
+
+All commands run from `backend/` after the setup steps 1 to 7. Inputs and results are committed
+in `eval/`.
+
+| Evaluation | Command | Input | Result file |
+|---|---|---|---|
+| Time model (success criterion 3) | `uv run python -m recipematch.time_model score` | `data/models/time_model.joblib` | `eval/results/time_model.json` |
+| Ranking: semantic search against BM25 (criterion 2), step 1 | `uv run python ../eval/ndcg_eval.py pool` | `eval/queries/test_queries.jsonl` (50 hand-written queries) | `eval/labels/*.csv`, `eval/labels/pool.json` |
+| Ranking, step 2 (after both people filled in the labels) | `uv run python ../eval/ndcg_eval.py score` | `eval/labels/abdulazeiz.csv`, `eval/labels/omar.csv` | `eval/results/ranking.json` |
+| Usefulness check | `uv run python ../eval/usefulness_check.py run` (one session per person), then `... summarize` | answers in `eval/usefulness/answers.csv` | `eval/results/usefulness.json` |
+
+How the ranking evaluation works: for each of the 50 queries the top 5 of the semantic ranking
+and of BM25 are taken from the same recipes that pass the hard filter, merged, shuffled with
+a fixed seed and written to two labelling sheets that do not show which system found a recipe.
+Each person grades the recipes 0 (poor), 1 (partial) or 2 (good) following
+`docs/labelling_guidelines.md`; queries 1 to 10 are graded by both (their agreement is
+reported as Cohen's kappa and their grades are averaged). NDCG@5 is computed per query and
+averaged for each system; the target is semantic at least 10% above BM25. The test queries,
+the labels and the usefulness answers are written by people, never by an AI assistant.
