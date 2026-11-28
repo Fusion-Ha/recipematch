@@ -15,3 +15,5 @@ data/mlflow/
 # Web page
 frontend/node_modules/
 frontend/dist/
+# Search index and model copy, built by recipematch.embed_index
+data/index/
