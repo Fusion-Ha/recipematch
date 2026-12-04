@@ -1,0 +1,50 @@
+{"id": 1, "ingredients": ["chicken breast", "broccoli", "garlic", "soy sauce", "rice"], "max_minutes": 30, "allergens": ["peanuts"]}
+{"id": 2, "ingredients": ["eggs", "spinach", "feta cheese", "onion"], "max_minutes": 15, "allergens": []}
+{"id": 3, "ingredients": ["spaghetti", "ground beef", "tomato sauce", "onion", "garlic", "parmesan cheese"], "max_minutes": 45, "allergens": []}
+{"id": 4, "ingredients": ["flour", "sugar", "butter", "eggs", "chocolate chips", "vanilla"], "max_minutes": 60, "allergens": ["nuts", "peanuts"]}
+{"id": 5, "ingredients": ["chickpeas", "cucumber", "tomatoes", "red onion", "lemon", "olive oil"], "max_minutes": 20, "allergens": ["milk"]}
+{"id": 6, "ingredients": ["salmon fillets", "lemon", "garlic", "asparagus"], "max_minutes": 30, "allergens": ["gluten"]}
+{"id": 7, "ingredients": ["ground beef", "flour tortillas", "cheddar cheese", "salsa", "lettuce", "tomatoes"], "max_minutes": 30, "allergens": []}
+{"id": 8, "ingredients": ["potatoes", "carrots", "celery", "onion", "chicken broth"], "max_minutes": 60, "allergens": ["eggs", "peanuts"]}
+{"id": 9, "ingredients": ["bananas", "oats", "eggs", "honey", "cinnamon"], "max_minutes": 45, "allergens": ["nuts"]}
+{"id": 10, "ingredients": ["chicken", "rice", "bell pepper", "onion", "garlic", "cumin", "lime"], "max_minutes": 45, "allergens": ["crustaceans", "fish", "molluscs"]}
+{"id": 11, "ingredients": ["oats", "milk", "banana", "honey"], "max_minutes": 10, "allergens": []}
+{"id": 12, "ingredients": ["flour", "milk", "eggs", "baking powder", "sugar", "butter"], "max_minutes": 30, "allergens": []}
+{"id": 13, "ingredients": ["eggs", "mushrooms", "cheddar cheese", "green onions", "bell pepper"], "max_minutes": 15, "allergens": ["peanuts"]}
+{"id": 14, "ingredients": ["avocado", "bread", "eggs", "tomatoes"], "max_minutes": 10, "allergens": ["nuts"]}
+{"id": 15, "ingredients": ["tuna", "mayonnaise", "celery", "bread"], "max_minutes": 10, "allergens": []}
+{"id": 16, "ingredients": ["chicken breast", "romaine lettuce", "parmesan cheese", "bread", "lemon juice", "garlic"], "max_minutes": 30, "allergens": ["fish"]}
+{"id": 17, "ingredients": ["lamb chops", "garlic", "rosemary", "lemon"], "max_minutes": 45, "allergens": []}
+{"id": 18, "ingredients": ["chicken thighs", "coconut milk", "curry powder", "onion", "garlic", "ginger", "tomatoes"], "max_minutes": 60, "allergens": ["eggs", "milk"]}
+{"id": 19, "ingredients": ["lentils", "carrots", "onion", "cumin", "tomatoes", "garlic"], "max_minutes": 60, "allergens": ["celery"]}
+{"id": 20, "ingredients": ["penne", "broccoli", "garlic", "olive oil", "parmesan cheese", "red pepper flakes"], "max_minutes": 20, "allergens": []}
+{"id": 21, "ingredients": ["black beans", "corn", "rice", "bell pepper", "onion", "cumin", "lime"], "max_minutes": 45, "allergens": ["milk"]}
+{"id": 22, "ingredients": ["ground turkey", "zucchini", "onion", "tomato sauce", "garlic"], "max_minutes": 30, "allergens": ["gluten"]}
+{"id": 23, "ingredients": ["shrimp", "garlic", "butter", "lemon", "parsley", "pasta"], "max_minutes": 20, "allergens": ["fish"]}
+{"id": 24, "ingredients": ["apples", "flour", "butter", "brown sugar", "oats", "cinnamon"], "max_minutes": 60, "allergens": ["nuts"]}
+{"id": 25, "ingredients": ["cream cheese", "graham crackers", "sugar", "eggs", "lemon"], "max_minutes": 120, "allergens": []}
+{"id": 26, "ingredients": ["flour", "yeast", "tomato sauce", "mozzarella cheese", "black olives", "olive oil"], "max_minutes": 90, "allergens": []}
+{"id": 27, "ingredients": ["potatoes", "butter", "milk", "garlic"], "max_minutes": 30, "allergens": []}
+{"id": 28, "ingredients": ["chicken wings", "hot sauce", "butter", "celery", "blue cheese"], "max_minutes": 60, "allergens": ["gluten"]}
+{"id": 29, "ingredients": ["flank steak", "broccoli", "soy sauce", "ginger", "garlic", "cornstarch", "rice"], "max_minutes": 30, "allergens": ["sesame-seeds"]}
+{"id": 30, "ingredients": ["sweet potatoes", "black beans", "onion", "chili powder", "corn tortillas", "avocado"], "max_minutes": 45, "allergens": ["milk", "eggs", "soybeans"]}
+{"id": 31, "ingredients": ["eggs", "tomatoes", "onion", "bell pepper", "garlic", "cumin"], "max_minutes": 30, "allergens": ["milk"]}
+{"id": 32, "ingredients": ["plain yogurt", "blueberries", "oats", "honey"], "max_minutes": 10, "allergens": ["nuts", "peanuts"]}
+{"id": 33, "ingredients": ["bread", "eggs", "milk", "cinnamon", "maple syrup"], "max_minutes": 20, "allergens": []}
+{"id": 34, "ingredients": ["flour", "blueberries", "sugar", "eggs", "butter", "milk", "baking powder"], "max_minutes": 45, "allergens": ["nuts"]}
+{"id": 35, "ingredients": ["tomatoes", "onion", "garlic", "basil", "vegetable broth"], "max_minutes": 45, "allergens": ["eggs", "fish"]}
+{"id": 36, "ingredients": ["cooked chicken", "flour tortillas", "lettuce", "tomatoes", "cheddar cheese"], "max_minutes": 15, "allergens": ["eggs"]}
+{"id": 37, "ingredients": ["quinoa", "cucumber", "cherry tomatoes", "feta cheese", "red onion", "lemon juice", "olive oil"], "max_minutes": 30, "allergens": ["gluten"]}
+{"id": 38, "ingredients": ["tilapia fillets", "lemon", "butter", "garlic", "parsley", "rice"], "max_minutes": 30, "allergens": []}
+{"id": 39, "ingredients": ["whole chicken", "potatoes", "carrots", "onion", "rosemary", "garlic", "lemon"], "max_minutes": 120, "allergens": ["gluten", "milk"]}
+{"id": 40, "ingredients": ["lamb", "basmati rice", "onion", "tomatoes", "cardamom", "cinnamon sticks", "whole cloves"], "max_minutes": 90, "allergens": []}
+{"id": 41, "ingredients": ["chickpeas", "spinach", "onion", "garlic", "ginger", "garam masala", "tomatoes", "coconut milk"], "max_minutes": 45, "allergens": ["milk", "nuts"]}
+{"id": 42, "ingredients": ["beef", "potatoes", "carrots", "onion", "celery", "beef broth", "tomato paste", "flour"], "max_minutes": 120, "allergens": []}
+{"id": 43, "ingredients": ["salmon", "soy sauce", "honey", "garlic", "ginger", "rice", "green onions"], "max_minutes": 30, "allergens": ["peanuts", "sesame-seeds"]}
+{"id": 44, "ingredients": ["eggplant", "tomato sauce", "mozzarella cheese", "parmesan cheese", "breadcrumbs", "eggs"], "max_minutes": 90, "allergens": ["fish"]}
+{"id": 45, "ingredients": ["bananas", "flour", "sugar", "eggs", "butter", "baking soda", "walnuts"], "max_minutes": 90, "allergens": []}
+{"id": 46, "ingredients": ["peanut butter", "oats", "honey", "chocolate chips"], "max_minutes": 15, "allergens": ["eggs"]}
+{"id": 47, "ingredients": ["chickpeas", "tahini", "lemon juice", "garlic", "olive oil"], "max_minutes": 10, "allergens": ["gluten"]}
+{"id": 48, "ingredients": ["rice", "mushrooms", "onion", "chicken broth", "parmesan cheese", "garlic", "butter"], "max_minutes": 60, "allergens": []}
+{"id": 49, "ingredients": ["macaroni", "cheddar cheese", "milk", "butter", "flour"], "max_minutes": 30, "allergens": []}
+{"id": 50, "ingredients": ["chicken breast", "bell pepper", "onion", "garlic", "tomatoes", "black beans", "corn", "rice", "cumin", "cheddar cheese"], "max_minutes": 60, "allergens": ["gluten", "eggs", "peanuts"]}
