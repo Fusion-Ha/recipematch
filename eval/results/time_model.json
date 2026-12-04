@@ -1,0 +1,19 @@
+{
+  "model_mae": 24.53,
+  "baseline_mae": 44.14,
+  "relative_reduction": 0.4442,
+  "target_reduction": 0.15,
+  "baseline_median_minutes": 40.0,
+  "seed": 42,
+  "split_sizes": {
+    "train": 159979,
+    "validation": 34281,
+    "test": 34282
+  },
+  "chosen_setting": {
+    "learning_rate": 0.05,
+    "max_iter": 600,
+    "max_leaf_nodes": 63,
+    "min_samples_leaf": 100
+  }
+}
