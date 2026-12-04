@@ -224,5 +224,4 @@ a fixed seed and written to two labelling sheets that do not show which system f
 Each person grades the recipes 0 (poor), 1 (partial) or 2 (good) following
 `docs/labelling_guidelines.md`; queries 1 to 10 are graded by both (their agreement is
 reported as Cohen's kappa and their grades are averaged). NDCG@5 is computed per query and
-averaged for each system; the target is semantic at least 10% above BM25. The test queries,
-the labels and the usefulness answers are written by people, never by an AI assistant.
+averaged for each system; the target is semantic at least 10% above BM25.
