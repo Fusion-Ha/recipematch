@@ -1,0 +1,144 @@
+/* Plain CSS, system fonts only: the page works with no internet connection. */
+:root {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #1f2933;
+  background: #f5f7fa;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+
+h1 {
+  margin-bottom: 0.25rem;
+}
+
+.intro {
+  margin-top: 0;
+  color: #52606d;
+}
+
+form {
+  display: grid;
+  gap: 1rem;
+  padding: 1rem;
+  background: #fff;
+  border: 1px solid #d9e2ec;
+  border-radius: 0.5rem;
+}
+
+label,
+legend {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+}
+
+input[type="text"],
+input:not([type]),
+select {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.5rem;
+  font: inherit;
+  border: 1px solid #9fb3c8;
+  border-radius: 0.25rem;
+}
+
+.row {
+  display: flex;
+  gap: 0.5rem;
+}
+
+button {
+  padding: 0.5rem 0.9rem;
+  font: inherit;
+  cursor: pointer;
+  background: #e4e7eb;
+  border: 1px solid #9fb3c8;
+  border-radius: 0.25rem;
+}
+
+button.primary {
+  color: #fff;
+  background: #2f6f4e;
+  border-color: #2f6f4e;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  padding: 0;
+  margin: 0.5rem 0 0;
+  list-style: none;
+}
+
+.chip {
+  padding: 0.2rem 0.6rem;
+  background: #d9f0e3;
+  border-color: #2f6f4e;
+  border-radius: 1rem;
+}
+
+fieldset {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #d9e2ec;
+  border-radius: 0.25rem;
+}
+
+.allergens {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+  gap: 0.25rem 1rem;
+}
+
+.check {
+  font-weight: normal;
+}
+
+.error {
+  padding: 0.6rem 0.8rem;
+  color: #8a1c1c;
+  background: #fde8e8;
+  border-radius: 0.25rem;
+}
+
+.note {
+  padding: 0.6rem 0.8rem;
+  font-style: italic;
+  background: #fff8e1;
+  border-radius: 0.25rem;
+}
+
+.card {
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.75rem;
+  background: #fff;
+  border: 1px solid #d9e2ec;
+  border-radius: 0.5rem;
+}
+
+.card h3 {
+  margin: 0 0 0.25rem;
+  text-transform: capitalize;
+}
+
+.card p {
+  margin: 0.2rem 0;
+}
+
+.time {
+  color: #52606d;
+}
