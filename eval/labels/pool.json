@@ -1,0 +1,1786 @@
+{
+  "1": {
+    "306853": {
+      "semantic": 1,
+      "bm25": 2
+    },
+    "277783": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "20257": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "226660": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "183395": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "327718": {
+      "semantic": null,
+      "bm25": 1
+    },
+    "215664": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "120351": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "168508": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "2": {
+    "218174": {
+      "semantic": 1,
+      "bm25": 2
+    },
+    "64142": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "212079": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "427154": {
+      "semantic": 4,
+      "bm25": 1
+    },
+    "347032": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "167806": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "93613": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "225815": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "3": {
+    "479140": {
+      "semantic": 1,
+      "bm25": 1
+    },
+    "306134": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "443943": {
+      "semantic": 3,
+      "bm25": 2
+    },
+    "81326": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "119234": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "162746": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "32836": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "241131": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "4": {
+    "76294": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "92352": {
+      "semantic": 2,
+      "bm25": 3
+    },
+    "360266": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "328865": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "443705": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "333306": {
+      "semantic": null,
+      "bm25": 1
+    },
+    "179831": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "356448": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "15426": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "5": {
+    "386160": {
+      "semantic": 1,
+      "bm25": 1
+    },
+    "256547": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "185331": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "196523": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "378055": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "143412": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "57730": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "432910": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "173516": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "6": {
+    "350861": {
+      "semantic": 1,
+      "bm25": 2
+    },
+    "494162": {
+      "semantic": 2,
+      "bm25": 4
+    },
+    "415538": {
+      "semantic": 3,
+      "bm25": 1
+    },
+    "12707": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "305328": {
+      "semantic": 5,
+      "bm25": 5
+    },
+    "438600": {
+      "semantic": null,
+      "bm25": 3
+    }
+  },
+  "7": {
+    "412615": {
+      "semantic": 1,
+      "bm25": 1
+    },
+    "10325": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "413083": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "220530": {
+      "semantic": 4,
+      "bm25": 2
+    },
+    "23118": {
+      "semantic": 5,
+      "bm25": 3
+    },
+    "206056": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "129937": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "8": {
+    "279177": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "221195": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "38089": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "328035": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "165527": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "186392": {
+      "semantic": null,
+      "bm25": 1
+    },
+    "394703": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "34391": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "17370": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "253198": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "9": {
+    "476873": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "514723": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "379668": {
+      "semantic": 3,
+      "bm25": 1
+    },
+    "182780": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "182775": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "59566": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "485529": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "326115": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "70920": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "10": {
+    "383276": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "459788": {
+      "semantic": 2,
+      "bm25": 2
+    },
+    "169472": {
+      "semantic": 3,
+      "bm25": 3
+    },
+    "297135": {
+      "semantic": 4,
+      "bm25": 1
+    },
+    "46668": {
+      "semantic": 5,
+      "bm25": 5
+    },
+    "502912": {
+      "semantic": null,
+      "bm25": 4
+    }
+  },
+  "11": {
+    "26650": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "415808": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "342390": {
+      "semantic": 3,
+      "bm25": 1
+    },
+    "310271": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "379668": {
+      "semantic": 5,
+      "bm25": 3
+    },
+    "59566": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "290047": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "255270": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "12": {
+    "378075": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "164099": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "21241": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "408296": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "306505": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "60755": {
+      "semantic": null,
+      "bm25": 1
+    },
+    "138710": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "121635": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "152548": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "361544": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "13": {
+    "330228": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "17215": {
+      "semantic": 2,
+      "bm25": 4
+    },
+    "146286": {
+      "semantic": 3,
+      "bm25": 5
+    },
+    "466529": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "196593": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "116818": {
+      "semantic": null,
+      "bm25": 1
+    },
+    "87606": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "34902": {
+      "semantic": null,
+      "bm25": 3
+    }
+  },
+  "14": {
+    "120887": {
+      "semantic": 1,
+      "bm25": 1
+    },
+    "67916": {
+      "semantic": 2,
+      "bm25": 3
+    },
+    "329845": {
+      "semantic": 3,
+      "bm25": 2
+    },
+    "372432": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "375903": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "296231": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "31775": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "15": {
+    "60164": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "299754": {
+      "semantic": 2,
+      "bm25": 2
+    },
+    "242551": {
+      "semantic": 3,
+      "bm25": 1
+    },
+    "27443": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "362162": {
+      "semantic": 5,
+      "bm25": 3
+    },
+    "60548": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "505732": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "16": {
+    "391310": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "21961": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "183395": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "145355": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "5447": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "26253": {
+      "semantic": null,
+      "bm25": 1
+    },
+    "404870": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "154656": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "55933": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "100003": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "17": {
+    "208888": {
+      "semantic": 1,
+      "bm25": 1
+    },
+    "363377": {
+      "semantic": 2,
+      "bm25": 3
+    },
+    "202598": {
+      "semantic": 3,
+      "bm25": 2
+    },
+    "333995": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "337433": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "25774": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "203903": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "18": {
+    "318428": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "299256": {
+      "semantic": 2,
+      "bm25": 4
+    },
+    "159851": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "507625": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "154747": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "37041": {
+      "semantic": null,
+      "bm25": 1
+    },
+    "306388": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "414548": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "457840": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "19": {
+    "30698": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "298391": {
+      "semantic": 2,
+      "bm25": 3
+    },
+    "151411": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "220471": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "515601": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "439888": {
+      "semantic": null,
+      "bm25": 1
+    },
+    "431192": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "235987": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "202573": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "20": {
+    "72506": {
+      "semantic": 1,
+      "bm25": 1
+    },
+    "56934": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "11647": {
+      "semantic": 3,
+      "bm25": 3
+    },
+    "215668": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "268336": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "317204": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "293477": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "105967": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "21": {
+    "162064": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "484062": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "144048": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "95995": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "477871": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "221645": {
+      "semantic": null,
+      "bm25": 1
+    },
+    "171618": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "249027": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "386005": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "90800": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "22": {
+    "317480": {
+      "semantic": 1,
+      "bm25": 1
+    },
+    "280431": {
+      "semantic": 2,
+      "bm25": 2
+    },
+    "499069": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "460683": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "241703": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "357830": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "246385": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "435616": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "23": {
+    "29828": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "101054": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "207040": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "494206": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "318833": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "526802": {
+      "semantic": null,
+      "bm25": 1
+    },
+    "199146": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "90560": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "275831": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "463094": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "24": {
+    "135967": {
+      "semantic": 1,
+      "bm25": 3
+    },
+    "372665": {
+      "semantic": 2,
+      "bm25": 2
+    },
+    "277847": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "269796": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "429366": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "100864": {
+      "semantic": null,
+      "bm25": 1
+    },
+    "179560": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "238052": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "25": {
+    "233819": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "88321": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "32446": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "328250": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "135737": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "295376": {
+      "semantic": null,
+      "bm25": 1
+    },
+    "164435": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "61301": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "305831": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "182830": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "26": {
+    "122922": {
+      "semantic": 1,
+      "bm25": 1
+    },
+    "71932": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "230542": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "227543": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "115128": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "457122": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "203322": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "126054": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "437935": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "27": {
+    "35263": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "236245": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "489838": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "18583": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "314039": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "228247": {
+      "semantic": null,
+      "bm25": 1
+    },
+    "39057": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "285143": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "53492": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "581": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "28": {
+    "23339": {
+      "semantic": 1,
+      "bm25": 1
+    },
+    "77228": {
+      "semantic": 2,
+      "bm25": 2
+    },
+    "53527": {
+      "semantic": 3,
+      "bm25": 4
+    },
+    "353685": {
+      "semantic": 4,
+      "bm25": 3
+    },
+    "34288": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "396638": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "29": {
+    "48921": {
+      "semantic": 1,
+      "bm25": 3
+    },
+    "364417": {
+      "semantic": 2,
+      "bm25": 1
+    },
+    "366369": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "37624": {
+      "semantic": 4,
+      "bm25": 4
+    },
+    "21467": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "247128": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "112836": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "30": {
+    "151090": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "92090": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "367439": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "335681": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "66191": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "236834": {
+      "semantic": null,
+      "bm25": 1
+    },
+    "152045": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "496195": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "240020": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "383404": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "31": {
+    "198344": {
+      "semantic": 1,
+      "bm25": 3
+    },
+    "414808": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "90949": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "508714": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "413829": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "282885": {
+      "semantic": null,
+      "bm25": 1
+    },
+    "162064": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "125294": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "32906": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "32": {
+    "207593": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "187433": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "409972": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "380652": {
+      "semantic": 4,
+      "bm25": 1
+    },
+    "122366": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "290047": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "308067": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "284630": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "373919": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "33": {
+    "76704": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "229721": {
+      "semantic": 2,
+      "bm25": 1
+    },
+    "301378": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "172268": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "362524": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "500261": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "284800": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "421603": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "237440": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "34": {
+    "249956": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "189523": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "224236": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "75835": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "178938": {
+      "semantic": 5,
+      "bm25": 3
+    },
+    "88221": {
+      "semantic": null,
+      "bm25": 1
+    },
+    "275577": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "296315": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "298904": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "35": {
+    "248508": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "314916": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "252440": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "40654": {
+      "semantic": 4,
+      "bm25": 1
+    },
+    "71324": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "238776": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "458636": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "68670": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "136471": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "36": {
+    "237022": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "226341": {
+      "semantic": 2,
+      "bm25": 1
+    },
+    "418946": {
+      "semantic": 3,
+      "bm25": 4
+    },
+    "95171": {
+      "semantic": 4,
+      "bm25": 5
+    },
+    "274614": {
+      "semantic": 5,
+      "bm25": 2
+    },
+    "179293": {
+      "semantic": null,
+      "bm25": 3
+    }
+  },
+  "37": {
+    "364944": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "362635": {
+      "semantic": 2,
+      "bm25": 3
+    },
+    "423995": {
+      "semantic": 3,
+      "bm25": 1
+    },
+    "420667": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "186090": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "383963": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "422397": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "384592": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "38": {
+    "147551": {
+      "semantic": 1,
+      "bm25": 1
+    },
+    "494061": {
+      "semantic": 2,
+      "bm25": 4
+    },
+    "460678": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "183995": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "195544": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "301756": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "57919": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "378354": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "39": {
+    "140409": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "147850": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "24284": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "63232": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "433298": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "299498": {
+      "semantic": null,
+      "bm25": 1
+    },
+    "13852": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "164587": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "155594": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "178644": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "40": {
+    "198948": {
+      "semantic": 1,
+      "bm25": 2
+    },
+    "40737": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "252558": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "49313": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "249618": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "112717": {
+      "semantic": null,
+      "bm25": 1
+    },
+    "181757": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "26328": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "101587": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "41": {
+    "21091": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "13065": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "424775": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "122234": {
+      "semantic": 4,
+      "bm25": 2
+    },
+    "497682": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "442377": {
+      "semantic": null,
+      "bm25": 1
+    },
+    "163665": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "25632": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "212752": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "42": {
+    "25527": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "28346": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "23393": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "25667": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "519882": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "209470": {
+      "semantic": null,
+      "bm25": 1
+    },
+    "378913": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "144894": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "407090": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "199446": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "43": {
+    "392910": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "215772": {
+      "semantic": 2,
+      "bm25": 5
+    },
+    "494162": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "87474": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "455026": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "31837": {
+      "semantic": null,
+      "bm25": 1
+    },
+    "185744": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "320129": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "389178": {
+      "semantic": null,
+      "bm25": 4
+    }
+  },
+  "44": {
+    "283877": {
+      "semantic": 1,
+      "bm25": 2
+    },
+    "319774": {
+      "semantic": 2,
+      "bm25": 4
+    },
+    "456439": {
+      "semantic": 3,
+      "bm25": 1
+    },
+    "456739": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "242921": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "125654": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "25191": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "45": {
+    "139558": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "348735": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "57419": {
+      "semantic": 3,
+      "bm25": 2
+    },
+    "218022": {
+      "semantic": 4,
+      "bm25": 1
+    },
+    "106413": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "68976": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "55020": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "110292": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "46": {
+    "289380": {
+      "semantic": 1,
+      "bm25": 1
+    },
+    "252909": {
+      "semantic": 2,
+      "bm25": 2
+    },
+    "224749": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "308315": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "474029": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "310861": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "310271": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "275035": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "47": {
+    "30084": {
+      "semantic": 1,
+      "bm25": 3
+    },
+    "87393": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "413437": {
+      "semantic": 3,
+      "bm25": 5
+    },
+    "69972": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "33147": {
+      "semantic": 5,
+      "bm25": 1
+    },
+    "287364": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "66843": {
+      "semantic": null,
+      "bm25": 4
+    }
+  },
+  "48": {
+    "170785": {
+      "semantic": 1,
+      "bm25": 3
+    },
+    "172566": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "76921": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "283172": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "350188": {
+      "semantic": 5,
+      "bm25": null
+    },
+    "52815": {
+      "semantic": null,
+      "bm25": 1
+    },
+    "253358": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "203770": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "339021": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "49": {
+    "67431": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "442223": {
+      "semantic": 2,
+      "bm25": 1
+    },
+    "62657": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "69389": {
+      "semantic": 4,
+      "bm25": 3
+    },
+    "57617": {
+      "semantic": 5,
+      "bm25": 2
+    },
+    "60350": {
+      "semantic": null,
+      "bm25": 4
+    },
+    "68040": {
+      "semantic": null,
+      "bm25": 5
+    }
+  },
+  "50": {
+    "183395": {
+      "semantic": 1,
+      "bm25": null
+    },
+    "145355": {
+      "semantic": 2,
+      "bm25": null
+    },
+    "5447": {
+      "semantic": 3,
+      "bm25": null
+    },
+    "356114": {
+      "semantic": 4,
+      "bm25": null
+    },
+    "163339": {
+      "semantic": 5,
+      "bm25": 5
+    },
+    "534998": {
+      "semantic": null,
+      "bm25": 1
+    },
+    "330806": {
+      "semantic": null,
+      "bm25": 2
+    },
+    "245428": {
+      "semantic": null,
+      "bm25": 3
+    },
+    "229636": {
+      "semantic": null,
+      "bm25": 4
+    }
+  }
+}
