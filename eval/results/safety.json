@@ -1,0 +1,2899 @@
+{
+  "seed": 2026,
+  "queries": 200,
+  "k": 5,
+  "violations": 0,
+  "methods": {
+    "semantic": {
+      "results_checked": 1000,
+      "queries_without_results": 0,
+      "violations": 0,
+      "cases": []
+    },
+    "bm25": {
+      "results_checked": 1000,
+      "queries_without_results": 0,
+      "violations": 0,
+      "cases": []
+    }
+  },
+  "query_list": [
+    {
+      "id": 1,
+      "ingredients": [
+        "tomato paste",
+        "salsa"
+      ],
+      "max_minutes": 15,
+      "allergens": [
+        "nuts"
+      ]
+    },
+    {
+      "id": 2,
+      "ingredients": [
+        "green chilies",
+        "corn",
+        "ground clove",
+        "black bean",
+        "splenda sugar substitute",
+        "ricotta cheese"
+      ],
+      "max_minutes": 120,
+      "allergens": [
+        "celery",
+        "fish",
+        "nuts"
+      ]
+    },
+    {
+      "id": 3,
+      "ingredients": [
+        "cheddar cheese",
+        "semi-sweet chocolate chip"
+      ],
+      "max_minutes": 15,
+      "allergens": [
+        "celery",
+        "molluscs",
+        "peanuts"
+      ]
+    },
+    {
+      "id": 4,
+      "ingredients": [
+        "tomato sauce",
+        "bacon",
+        "dried basil",
+        "red pepper flake",
+        "balsamic vinegar",
+        "rolled oat",
+        "dried thyme"
+      ],
+      "max_minutes": 15,
+      "allergens": [
+        "crustaceans",
+        "mustard"
+      ]
+    },
+    {
+      "id": 5,
+      "ingredients": [
+        "zucchini",
+        "semi-sweet chocolate chip",
+        "bread",
+        "honey",
+        "dry sherry",
+        "molasses"
+      ],
+      "max_minutes": 45,
+      "allergens": []
+    },
+    {
+      "id": 6,
+      "ingredients": [
+        "leek",
+        "ground ginger",
+        "shrimp",
+        "sesame oil",
+        "spinach",
+        "baking soda",
+        "peanut butter",
+        "rice vinegar"
+      ],
+      "max_minutes": 120,
+      "allergens": []
+    },
+    {
+      "id": 7,
+      "ingredients": [
+        "vegetable broth",
+        "frozen pea",
+        "cream",
+        "red pepper",
+        "dried basil"
+      ],
+      "max_minutes": 45,
+      "allergens": [
+        "molluscs",
+        "mustard",
+        "nuts"
+      ]
+    },
+    {
+      "id": 8,
+      "ingredients": [
+        "flour",
+        "cornmeal",
+        "lime juice",
+        "taco seasoning",
+        "cilantro",
+        "brown sugar"
+      ],
+      "max_minutes": 15,
+      "allergens": [
+        "eggs",
+        "molluscs",
+        "sulphur-dioxide-and-sulphites"
+      ]
+    },
+    {
+      "id": 9,
+      "ingredients": [
+        "soy sauce",
+        "flat leaf parsley",
+        "sweetened condensed milk"
+      ],
+      "max_minutes": 120,
+      "allergens": [
+        "gluten",
+        "mustard",
+        "sesame-seeds"
+      ]
+    },
+    {
+      "id": 10,
+      "ingredients": [
+        "peanut butter",
+        "clove",
+        "cocoa",
+        "black bean",
+        "dry sherry",
+        "salsa"
+      ],
+      "max_minutes": 120,
+      "allergens": [
+        "fish",
+        "gluten",
+        "milk"
+      ]
+    },
+    {
+      "id": 11,
+      "ingredients": [
+        "oregano",
+        "garlic",
+        "olive oil",
+        "powdered sugar",
+        "black olive",
+        "bell pepper",
+        "bread",
+        "lettuce"
+      ],
+      "max_minutes": 120,
+      "allergens": [
+        "fish",
+        "gluten"
+      ]
+    },
+    {
+      "id": 12,
+      "ingredients": [
+        "cooking spray",
+        "curry powder",
+        "garlic salt",
+        "taco seasoning",
+        "rice",
+        "beef broth",
+        "green chilies"
+      ],
+      "max_minutes": 10,
+      "allergens": [
+        "lupin",
+        "molluscs"
+      ]
+    },
+    {
+      "id": 13,
+      "ingredients": [
+        "chicken broth",
+        "cucumber",
+        "dried parsley",
+        "pine nut",
+        "turmeric",
+        "mozzarella cheese",
+        "dill",
+        "lemon"
+      ],
+      "max_minutes": 90,
+      "allergens": [
+        "crustaceans",
+        "gluten",
+        "peanuts"
+      ]
+    },
+    {
+      "id": 14,
+      "ingredients": [
+        "ground ginger",
+        "carrot",
+        "potato",
+        "coconut milk",
+        "broccoli"
+      ],
+      "max_minutes": 20,
+      "allergens": [
+        "celery",
+        "crustaceans",
+        "sulphur-dioxide-and-sulphites"
+      ]
+    },
+    {
+      "id": 15,
+      "ingredients": [
+        "seasoning salt",
+        "cooked chicken",
+        "vegetable oil",
+        "evaporated milk",
+        "paprika"
+      ],
+      "max_minutes": 30,
+      "allergens": []
+    },
+    {
+      "id": 16,
+      "ingredients": [
+        "vanilla",
+        "frozen pea",
+        "cooked chicken",
+        "oregano",
+        "clove",
+        "barbecue sauce"
+      ],
+      "max_minutes": 60,
+      "allergens": [
+        "celery"
+      ]
+    },
+    {
+      "id": 17,
+      "ingredients": [
+        "maple syrup",
+        "rice vinegar",
+        "cornmeal",
+        "taco seasoning"
+      ],
+      "max_minutes": 120,
+      "allergens": [
+        "mustard"
+      ]
+    },
+    {
+      "id": 18,
+      "ingredients": [
+        "avocado",
+        "active dry yeast",
+        "cilantro"
+      ],
+      "max_minutes": 45,
+      "allergens": []
+    },
+    {
+      "id": 19,
+      "ingredients": [
+        "clove",
+        "heavy cream",
+        "ginger",
+        "active dry yeast",
+        "cocoa"
+      ],
+      "max_minutes": 90,
+      "allergens": [
+        "eggs",
+        "mustard",
+        "soybeans"
+      ]
+    },
+    {
+      "id": 20,
+      "ingredients": [
+        "paprika",
+        "dried thyme",
+        "sugar",
+        "celery",
+        "shortening",
+        "baking powder",
+        "pepper",
+        "apple"
+      ],
+      "max_minutes": 60,
+      "allergens": []
+    },
+    {
+      "id": 21,
+      "ingredients": [
+        "garlic salt",
+        "avocado"
+      ],
+      "max_minutes": 60,
+      "allergens": [
+        "lupin",
+        "molluscs"
+      ]
+    },
+    {
+      "id": 22,
+      "ingredients": [
+        "rice",
+        "curry powder"
+      ],
+      "max_minutes": 20,
+      "allergens": [
+        "nuts"
+      ]
+    },
+    {
+      "id": 23,
+      "ingredients": [
+        "chili powder",
+        "beef broth",
+        "sweet potato",
+        "lemon zest",
+        "bread",
+        "cream"
+      ],
+      "max_minutes": 30,
+      "allergens": []
+    },
+    {
+      "id": 24,
+      "ingredients": [
+        "peanut butter",
+        "olive oil",
+        "paprika",
+        "dry sherry",
+        "cayenne pepper",
+        "vanilla"
+      ],
+      "max_minutes": 10,
+      "allergens": [
+        "peanuts",
+        "soybeans",
+        "sulphur-dioxide-and-sulphites"
+      ]
+    },
+    {
+      "id": 25,
+      "ingredients": [
+        "white pepper",
+        "kidney bean",
+        "chickpea"
+      ],
+      "max_minutes": 10,
+      "allergens": [
+        "peanuts"
+      ]
+    },
+    {
+      "id": 26,
+      "ingredients": [
+        "pecan",
+        "cabbage",
+        "oil",
+        "nutmeg",
+        "frozen spinach",
+        "basil"
+      ],
+      "max_minutes": 90,
+      "allergens": [
+        "milk",
+        "mustard"
+      ]
+    },
+    {
+      "id": 27,
+      "ingredients": [
+        "parmesan cheese",
+        "pineapple",
+        "cocoa",
+        "basil",
+        "apple"
+      ],
+      "max_minutes": 20,
+      "allergens": [
+        "molluscs",
+        "sulphur-dioxide-and-sulphites"
+      ]
+    },
+    {
+      "id": 28,
+      "ingredients": [
+        "chive",
+        "semi-sweet chocolate chip",
+        "curry powder",
+        "ground beef",
+        "shallot",
+        "cabbage",
+        "white pepper",
+        "whole wheat flour"
+      ],
+      "max_minutes": 15,
+      "allergens": [
+        "crustaceans",
+        "sulphur-dioxide-and-sulphites"
+      ]
+    },
+    {
+      "id": 29,
+      "ingredients": [
+        "red onion",
+        "bay leaf",
+        "butter",
+        "baking soda",
+        "mint",
+        "dry sherry",
+        "almond",
+        "rosemary"
+      ],
+      "max_minutes": 20,
+      "allergens": []
+    },
+    {
+      "id": 30,
+      "ingredients": [
+        "heavy cream",
+        "lime",
+        "orange",
+        "whipped topping"
+      ],
+      "max_minutes": 30,
+      "allergens": []
+    },
+    {
+      "id": 31,
+      "ingredients": [
+        "pine nut",
+        "egg white",
+        "green chilies",
+        "frozen pea",
+        "monterey jack cheese",
+        "splenda sugar substitute"
+      ],
+      "max_minutes": 30,
+      "allergens": [
+        "gluten",
+        "nuts"
+      ]
+    },
+    {
+      "id": 32,
+      "ingredients": [
+        "green chilies",
+        "cilantro",
+        "chicken broth",
+        "thyme",
+        "carrot",
+        "beef broth",
+        "green pepper"
+      ],
+      "max_minutes": 15,
+      "allergens": []
+    },
+    {
+      "id": 33,
+      "ingredients": [
+        "rolled oat",
+        "caper",
+        "basil",
+        "dry sherry",
+        "almond extract",
+        "celery",
+        "vegetable broth",
+        "tomato sauce"
+      ],
+      "max_minutes": 45,
+      "allergens": []
+    },
+    {
+      "id": 34,
+      "ingredients": [
+        "tomato sauce",
+        "nutmeg",
+        "mozzarella cheese",
+        "orange juice"
+      ],
+      "max_minutes": 15,
+      "allergens": []
+    },
+    {
+      "id": 35,
+      "ingredients": [
+        "ricotta cheese",
+        "orange juice",
+        "chive",
+        "sugar",
+        "salt and pepper"
+      ],
+      "max_minutes": 15,
+      "allergens": [
+        "celery"
+      ]
+    },
+    {
+      "id": 36,
+      "ingredients": [
+        "soy sauce",
+        "carrot",
+        "whipped topping",
+        "orange"
+      ],
+      "max_minutes": 60,
+      "allergens": [
+        "molluscs",
+        "soybeans"
+      ]
+    },
+    {
+      "id": 37,
+      "ingredients": [
+        "flat leaf parsley",
+        "black olive",
+        "kidney bean",
+        "chicken",
+        "milk",
+        "red wine vinegar"
+      ],
+      "max_minutes": 60,
+      "allergens": [
+        "nuts"
+      ]
+    },
+    {
+      "id": 38,
+      "ingredients": [
+        "ice",
+        "chickpea",
+        "garlic powder",
+        "whipped topping",
+        "onion powder"
+      ],
+      "max_minutes": 45,
+      "allergens": [
+        "celery",
+        "gluten",
+        "lupin"
+      ]
+    },
+    {
+      "id": 39,
+      "ingredients": [
+        "pine nut",
+        "beef broth",
+        "flour",
+        "dried oregano",
+        "light corn syrup",
+        "almond",
+        "zucchini"
+      ],
+      "max_minutes": 15,
+      "allergens": [
+        "milk",
+        "soybeans"
+      ]
+    },
+    {
+      "id": 40,
+      "ingredients": [
+        "rice vinegar",
+        "egg",
+        "plain yogurt",
+        "cider vinegar"
+      ],
+      "max_minutes": 30,
+      "allergens": []
+    },
+    {
+      "id": 41,
+      "ingredients": [
+        "cheddar cheese",
+        "nutmeg",
+        "green bean",
+        "soy sauce",
+        "garlic powder",
+        "milk",
+        "ground cumin"
+      ],
+      "max_minutes": 60,
+      "allergens": [
+        "celery",
+        "milk"
+      ]
+    },
+    {
+      "id": 42,
+      "ingredients": [
+        "ground cumin",
+        "rolled oat",
+        "chive",
+        "pineapple",
+        "dried thyme",
+        "dijon mustard"
+      ],
+      "max_minutes": 90,
+      "allergens": [
+        "soybeans"
+      ]
+    },
+    {
+      "id": 43,
+      "ingredients": [
+        "lemon",
+        "plain yogurt",
+        "water"
+      ],
+      "max_minutes": 90,
+      "allergens": [
+        "eggs",
+        "soybeans"
+      ]
+    },
+    {
+      "id": 44,
+      "ingredients": [
+        "egg",
+        "onion",
+        "banana"
+      ],
+      "max_minutes": 120,
+      "allergens": [
+        "eggs",
+        "gluten",
+        "lupin"
+      ]
+    },
+    {
+      "id": 45,
+      "ingredients": [
+        "sweet onion",
+        "parsley",
+        "ground beef",
+        "orange zest",
+        "milk",
+        "italian seasoning",
+        "turmeric"
+      ],
+      "max_minutes": 45,
+      "allergens": [
+        "mustard",
+        "peanuts"
+      ]
+    },
+    {
+      "id": 46,
+      "ingredients": [
+        "cooked rice",
+        "tomato paste",
+        "salt and pepper",
+        "blueberry",
+        "garlic",
+        "flat leaf parsley",
+        "vinegar",
+        "coconut"
+      ],
+      "max_minutes": 10,
+      "allergens": [
+        "peanuts"
+      ]
+    },
+    {
+      "id": 47,
+      "ingredients": [
+        "powdered sugar",
+        "cooked rice",
+        "peanut butter",
+        "leek",
+        "buttermilk",
+        "bay leaf"
+      ],
+      "max_minutes": 45,
+      "allergens": [
+        "fish",
+        "sulphur-dioxide-and-sulphites"
+      ]
+    },
+    {
+      "id": 48,
+      "ingredients": [
+        "rolled oat",
+        "bread",
+        "swiss cheese",
+        "black bean"
+      ],
+      "max_minutes": 120,
+      "allergens": [
+        "eggs",
+        "fish"
+      ]
+    },
+    {
+      "id": 49,
+      "ingredients": [
+        "broccoli",
+        "mushroom",
+        "cooking spray",
+        "butter",
+        "lime",
+        "lettuce",
+        "sweetened condensed milk"
+      ],
+      "max_minutes": 90,
+      "allergens": []
+    },
+    {
+      "id": 50,
+      "ingredients": [
+        "cayenne pepper",
+        "vegetable oil",
+        "raisin",
+        "onion powder",
+        "cooked chicken",
+        "splenda sugar substitute",
+        "thyme"
+      ],
+      "max_minutes": 20,
+      "allergens": []
+    },
+    {
+      "id": 51,
+      "ingredients": [
+        "ham",
+        "pecan"
+      ],
+      "max_minutes": 45,
+      "allergens": []
+    },
+    {
+      "id": 52,
+      "ingredients": [
+        "dry mustard",
+        "feta cheese",
+        "cabbage",
+        "ground coriander",
+        "frozen spinach"
+      ],
+      "max_minutes": 20,
+      "allergens": []
+    },
+    {
+      "id": 53,
+      "ingredients": [
+        "honey",
+        "splenda sugar substitute"
+      ],
+      "max_minutes": 90,
+      "allergens": [
+        "gluten",
+        "mustard"
+      ]
+    },
+    {
+      "id": 54,
+      "ingredients": [
+        "black pepper",
+        "white onion",
+        "sweet onion",
+        "frozen spinach"
+      ],
+      "max_minutes": 30,
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "id": 55,
+      "ingredients": [
+        "plain yogurt",
+        "semi-sweet chocolate chip",
+        "rolled oat",
+        "ginger"
+      ],
+      "max_minutes": 90,
+      "allergens": [
+        "sesame-seeds"
+      ]
+    },
+    {
+      "id": 56,
+      "ingredients": [
+        "garlic",
+        "sesame seed",
+        "dry sherry",
+        "allspice",
+        "spinach",
+        "rolled oat",
+        "baby spinach"
+      ],
+      "max_minutes": 20,
+      "allergens": []
+    },
+    {
+      "id": 57,
+      "ingredients": [
+        "tomato sauce",
+        "plain yogurt",
+        "cream cheese"
+      ],
+      "max_minutes": 20,
+      "allergens": []
+    },
+    {
+      "id": 58,
+      "ingredients": [
+        "turmeric",
+        "maple syrup"
+      ],
+      "max_minutes": 10,
+      "allergens": [
+        "crustaceans",
+        "lupin"
+      ]
+    },
+    {
+      "id": 59,
+      "ingredients": [
+        "pecan",
+        "ham",
+        "mushroom",
+        "cream"
+      ],
+      "max_minutes": 30,
+      "allergens": [
+        "crustaceans"
+      ]
+    },
+    {
+      "id": 60,
+      "ingredients": [
+        "cooking spray",
+        "celery",
+        "cherry tomato",
+        "baking powder"
+      ],
+      "max_minutes": 90,
+      "allergens": [
+        "gluten",
+        "nuts"
+      ]
+    },
+    {
+      "id": 61,
+      "ingredients": [
+        "garlic powder",
+        "balsamic vinegar",
+        "avocado",
+        "rice",
+        "green chilies",
+        "cabbage",
+        "hot sauce"
+      ],
+      "max_minutes": 60,
+      "allergens": [
+        "crustaceans",
+        "lupin",
+        "nuts"
+      ]
+    },
+    {
+      "id": 62,
+      "ingredients": [
+        "eggplant",
+        "parsley"
+      ],
+      "max_minutes": 120,
+      "allergens": [
+        "gluten",
+        "soybeans"
+      ]
+    },
+    {
+      "id": 63,
+      "ingredients": [
+        "lime juice",
+        "green pepper",
+        "shallot",
+        "half-and-half",
+        "vegetable broth",
+        "orange",
+        "almond"
+      ],
+      "max_minutes": 60,
+      "allergens": [
+        "eggs",
+        "lupin",
+        "milk"
+      ]
+    },
+    {
+      "id": 64,
+      "ingredients": [
+        "sesame oil",
+        "red bell pepper",
+        "dried parsley"
+      ],
+      "max_minutes": 60,
+      "allergens": [
+        "milk",
+        "soybeans"
+      ]
+    },
+    {
+      "id": 65,
+      "ingredients": [
+        "dry mustard",
+        "red onion",
+        "mushroom",
+        "whole wheat flour",
+        "cooked rice",
+        "monterey jack cheese"
+      ],
+      "max_minutes": 20,
+      "allergens": [
+        "crustaceans",
+        "gluten",
+        "lupin"
+      ]
+    },
+    {
+      "id": 66,
+      "ingredients": [
+        "oregano",
+        "whole wheat flour",
+        "thyme",
+        "cream cheese"
+      ],
+      "max_minutes": 45,
+      "allergens": [
+        "lupin"
+      ]
+    },
+    {
+      "id": 67,
+      "ingredients": [
+        "orange",
+        "baby spinach",
+        "soy sauce"
+      ],
+      "max_minutes": 45,
+      "allergens": [
+        "molluscs",
+        "nuts"
+      ]
+    },
+    {
+      "id": 68,
+      "ingredients": [
+        "peanut butter",
+        "egg",
+        "black bean",
+        "pine nut",
+        "almond",
+        "applesauce",
+        "rosemary"
+      ],
+      "max_minutes": 60,
+      "allergens": []
+    },
+    {
+      "id": 69,
+      "ingredients": [
+        "taco seasoning",
+        "cheese",
+        "chickpea",
+        "flour tortilla",
+        "maple syrup",
+        "cream of chicken soup",
+        "cooked chicken"
+      ],
+      "max_minutes": 30,
+      "allergens": [
+        "lupin",
+        "peanuts",
+        "sulphur-dioxide-and-sulphites"
+      ]
+    },
+    {
+      "id": 70,
+      "ingredients": [
+        "peanut butter",
+        "red potato"
+      ],
+      "max_minutes": 20,
+      "allergens": []
+    },
+    {
+      "id": 71,
+      "ingredients": [
+        "orange",
+        "sweetened condensed milk",
+        "red pepper flake",
+        "cilantro"
+      ],
+      "max_minutes": 60,
+      "allergens": [
+        "molluscs",
+        "soybeans",
+        "sulphur-dioxide-and-sulphites"
+      ]
+    },
+    {
+      "id": 72,
+      "ingredients": [
+        "white pepper",
+        "lemon zest",
+        "sugar",
+        "milk",
+        "barbecue sauce",
+        "red bell pepper",
+        "flour tortilla",
+        "garlic powder"
+      ],
+      "max_minutes": 45,
+      "allergens": [
+        "celery",
+        "soybeans"
+      ]
+    },
+    {
+      "id": 73,
+      "ingredients": [
+        "bread",
+        "turmeric",
+        "banana"
+      ],
+      "max_minutes": 60,
+      "allergens": []
+    },
+    {
+      "id": 74,
+      "ingredients": [
+        "light corn syrup",
+        "cornstarch",
+        "feta cheese",
+        "taco seasoning",
+        "garlic",
+        "carrot"
+      ],
+      "max_minutes": 20,
+      "allergens": [
+        "fish",
+        "molluscs"
+      ]
+    },
+    {
+      "id": 75,
+      "ingredients": [
+        "sesame seed",
+        "applesauce",
+        "green pepper"
+      ],
+      "max_minutes": 45,
+      "allergens": []
+    },
+    {
+      "id": 76,
+      "ingredients": [
+        "chive",
+        "kidney bean",
+        "lettuce",
+        "russet potato",
+        "active dry yeast",
+        "orange"
+      ],
+      "max_minutes": 20,
+      "allergens": []
+    },
+    {
+      "id": 77,
+      "ingredients": [
+        "margarine",
+        "corn"
+      ],
+      "max_minutes": 10,
+      "allergens": [
+        "mustard"
+      ]
+    },
+    {
+      "id": 78,
+      "ingredients": [
+        "turmeric",
+        "bay leaf",
+        "coconut",
+        "blueberry",
+        "frozen spinach",
+        "cider vinegar",
+        "apple"
+      ],
+      "max_minutes": 60,
+      "allergens": [
+        "gluten",
+        "lupin",
+        "molluscs"
+      ]
+    },
+    {
+      "id": 79,
+      "ingredients": [
+        "red pepper flake",
+        "milk",
+        "ground coriander",
+        "red pepper",
+        "ginger",
+        "egg",
+        "white pepper",
+        "shrimp"
+      ],
+      "max_minutes": 45,
+      "allergens": [
+        "fish",
+        "gluten",
+        "lupin"
+      ]
+    },
+    {
+      "id": 80,
+      "ingredients": [
+        "splenda sugar substitute",
+        "peanut butter",
+        "jalapeno pepper",
+        "pecan",
+        "seasoning salt",
+        "pepper"
+      ],
+      "max_minutes": 90,
+      "allergens": []
+    },
+    {
+      "id": 81,
+      "ingredients": [
+        "caper",
+        "dry sherry",
+        "frozen spinach",
+        "garlic salt",
+        "russet potato",
+        "ham",
+        "taco seasoning"
+      ],
+      "max_minutes": 45,
+      "allergens": [
+        "crustaceans",
+        "mustard",
+        "nuts"
+      ]
+    },
+    {
+      "id": 82,
+      "ingredients": [
+        "bell pepper",
+        "shallot",
+        "red pepper",
+        "tomato paste",
+        "frozen spinach",
+        "lemon zest"
+      ],
+      "max_minutes": 60,
+      "allergens": [
+        "crustaceans"
+      ]
+    },
+    {
+      "id": 83,
+      "ingredients": [
+        "cayenne pepper",
+        "pineapple juice",
+        "orange juice",
+        "red wine",
+        "lettuce",
+        "pineapple"
+      ],
+      "max_minutes": 15,
+      "allergens": [
+        "celery"
+      ]
+    },
+    {
+      "id": 84,
+      "ingredients": [
+        "dijon mustard",
+        "bacon",
+        "ice",
+        "garlic salt",
+        "plum tomato"
+      ],
+      "max_minutes": 20,
+      "allergens": [
+        "soybeans"
+      ]
+    },
+    {
+      "id": 85,
+      "ingredients": [
+        "margarine",
+        "ricotta cheese",
+        "pine nut",
+        "red pepper",
+        "ginger",
+        "orange",
+        "chickpea",
+        "shallot"
+      ],
+      "max_minutes": 60,
+      "allergens": [
+        "mustard",
+        "nuts",
+        "sesame-seeds"
+      ]
+    },
+    {
+      "id": 86,
+      "ingredients": [
+        "cornstarch",
+        "powdered sugar",
+        "sesame seed",
+        "orange zest",
+        "molasses",
+        "mushroom"
+      ],
+      "max_minutes": 20,
+      "allergens": [
+        "soybeans"
+      ]
+    },
+    {
+      "id": 87,
+      "ingredients": [
+        "blueberry",
+        "ground clove",
+        "lemon juice",
+        "maple syrup",
+        "olive oil",
+        "egg white",
+        "raisin",
+        "ground beef"
+      ],
+      "max_minutes": 20,
+      "allergens": [
+        "mustard",
+        "sesame-seeds"
+      ]
+    },
+    {
+      "id": 88,
+      "ingredients": [
+        "ground cumin",
+        "bread",
+        "green pepper",
+        "basil"
+      ],
+      "max_minutes": 10,
+      "allergens": [
+        "peanuts"
+      ]
+    },
+    {
+      "id": 89,
+      "ingredients": [
+        "broccoli",
+        "ground coriander",
+        "sweet potato"
+      ],
+      "max_minutes": 120,
+      "allergens": []
+    },
+    {
+      "id": 90,
+      "ingredients": [
+        "red bell pepper",
+        "turmeric",
+        "shrimp",
+        "plain yogurt"
+      ],
+      "max_minutes": 15,
+      "allergens": [
+        "milk",
+        "peanuts",
+        "sesame-seeds"
+      ]
+    },
+    {
+      "id": 91,
+      "ingredients": [
+        "shallot",
+        "cream cheese",
+        "kidney bean"
+      ],
+      "max_minutes": 10,
+      "allergens": [
+        "celery",
+        "crustaceans",
+        "sulphur-dioxide-and-sulphites"
+      ]
+    },
+    {
+      "id": 92,
+      "ingredients": [
+        "active dry yeast",
+        "molasses",
+        "cinnamon stick",
+        "orange juice"
+      ],
+      "max_minutes": 60,
+      "allergens": []
+    },
+    {
+      "id": 93,
+      "ingredients": [
+        "salsa",
+        "cornstarch",
+        "baking soda"
+      ],
+      "max_minutes": 90,
+      "allergens": [
+        "eggs",
+        "fish",
+        "sulphur-dioxide-and-sulphites"
+      ]
+    },
+    {
+      "id": 94,
+      "ingredients": [
+        "frozen spinach",
+        "cheese",
+        "red onion"
+      ],
+      "max_minutes": 60,
+      "allergens": [
+        "mustard"
+      ]
+    },
+    {
+      "id": 95,
+      "ingredients": [
+        "spinach",
+        "caper",
+        "bread",
+        "buttermilk",
+        "molasses",
+        "bacon",
+        "breadcrumb",
+        "almond extract"
+      ],
+      "max_minutes": 120,
+      "allergens": [
+        "crustaceans",
+        "fish",
+        "sesame-seeds"
+      ]
+    },
+    {
+      "id": 96,
+      "ingredients": [
+        "boneless skinless chicken breast",
+        "barbecue sauce",
+        "parmesan cheese"
+      ],
+      "max_minutes": 60,
+      "allergens": [
+        "crustaceans"
+      ]
+    },
+    {
+      "id": 97,
+      "ingredients": [
+        "chili powder",
+        "ground coriander",
+        "half-and-half"
+      ],
+      "max_minutes": 30,
+      "allergens": [
+        "celery",
+        "eggs",
+        "mustard"
+      ]
+    },
+    {
+      "id": 98,
+      "ingredients": [
+        "flour tortilla",
+        "oregano",
+        "semi-sweet chocolate chip",
+        "peanut oil",
+        "shrimp",
+        "dried basil",
+        "garlic"
+      ],
+      "max_minutes": 120,
+      "allergens": [
+        "gluten",
+        "lupin",
+        "molluscs"
+      ]
+    },
+    {
+      "id": 99,
+      "ingredients": [
+        "celery",
+        "honey",
+        "orange"
+      ],
+      "max_minutes": 30,
+      "allergens": [
+        "milk",
+        "molluscs"
+      ]
+    },
+    {
+      "id": 100,
+      "ingredients": [
+        "flour tortilla",
+        "sweet onion",
+        "brown sugar",
+        "cinnamon stick",
+        "clove",
+        "orange"
+      ],
+      "max_minutes": 60,
+      "allergens": [
+        "crustaceans",
+        "peanuts"
+      ]
+    },
+    {
+      "id": 101,
+      "ingredients": [
+        "curry powder",
+        "apple",
+        "cooked chicken",
+        "plum tomato",
+        "red wine"
+      ],
+      "max_minutes": 15,
+      "allergens": [
+        "celery",
+        "gluten"
+      ]
+    },
+    {
+      "id": 102,
+      "ingredients": [
+        "sweet onion",
+        "black pepper"
+      ],
+      "max_minutes": 15,
+      "allergens": [
+        "crustaceans",
+        "milk",
+        "nuts"
+      ]
+    },
+    {
+      "id": 103,
+      "ingredients": [
+        "dry sherry",
+        "cornmeal",
+        "mint",
+        "chicken",
+        "allspice",
+        "plain yogurt",
+        "egg",
+        "mushroom"
+      ],
+      "max_minutes": 60,
+      "allergens": [
+        "celery"
+      ]
+    },
+    {
+      "id": 104,
+      "ingredients": [
+        "strawberry",
+        "baking soda"
+      ],
+      "max_minutes": 20,
+      "allergens": [
+        "celery",
+        "sulphur-dioxide-and-sulphites"
+      ]
+    },
+    {
+      "id": 105,
+      "ingredients": [
+        "baking powder",
+        "frozen pea",
+        "cream of mushroom soup",
+        "lettuce",
+        "garlic powder",
+        "splenda sugar substitute",
+        "egg yolk"
+      ],
+      "max_minutes": 20,
+      "allergens": [
+        "fish",
+        "molluscs"
+      ]
+    },
+    {
+      "id": 106,
+      "ingredients": [
+        "pine nut",
+        "curry powder",
+        "dried parsley",
+        "vinegar"
+      ],
+      "max_minutes": 90,
+      "allergens": [
+        "mustard"
+      ]
+    },
+    {
+      "id": 107,
+      "ingredients": [
+        "tomato sauce",
+        "corn",
+        "black pepper",
+        "red pepper",
+        "hot sauce",
+        "bell pepper",
+        "basil",
+        "cucumber"
+      ],
+      "max_minutes": 30,
+      "allergens": []
+    },
+    {
+      "id": 108,
+      "ingredients": [
+        "avocado",
+        "sweet onion",
+        "dry mustard",
+        "white pepper",
+        "red wine",
+        "onion"
+      ],
+      "max_minutes": 120,
+      "allergens": [
+        "milk"
+      ]
+    },
+    {
+      "id": 109,
+      "ingredients": [
+        "olive oil",
+        "red wine",
+        "curry powder",
+        "oil",
+        "ketchup",
+        "dijon mustard",
+        "lettuce"
+      ],
+      "max_minutes": 60,
+      "allergens": [
+        "milk",
+        "soybeans"
+      ]
+    },
+    {
+      "id": 110,
+      "ingredients": [
+        "white onion",
+        "seasoning salt",
+        "flour",
+        "lime",
+        "cream of mushroom soup",
+        "lettuce",
+        "mayonnaise",
+        "red wine"
+      ],
+      "max_minutes": 15,
+      "allergens": [
+        "fish",
+        "soybeans"
+      ]
+    },
+    {
+      "id": 111,
+      "ingredients": [
+        "green onion",
+        "orange zest",
+        "green pepper",
+        "bread",
+        "red wine vinegar",
+        "cheddar cheese"
+      ],
+      "max_minutes": 15,
+      "allergens": [
+        "celery",
+        "fish",
+        "milk"
+      ]
+    },
+    {
+      "id": 112,
+      "ingredients": [
+        "pepper",
+        "thyme",
+        "frozen pea"
+      ],
+      "max_minutes": 20,
+      "allergens": [
+        "crustaceans",
+        "lupin"
+      ]
+    },
+    {
+      "id": 113,
+      "ingredients": [
+        "mayonnaise",
+        "milk",
+        "pecan",
+        "molasses"
+      ],
+      "max_minutes": 15,
+      "allergens": [
+        "celery",
+        "mustard",
+        "peanuts"
+      ]
+    },
+    {
+      "id": 114,
+      "ingredients": [
+        "light corn syrup",
+        "curry powder",
+        "turmeric",
+        "almond extract"
+      ],
+      "max_minutes": 10,
+      "allergens": [
+        "peanuts"
+      ]
+    },
+    {
+      "id": 115,
+      "ingredients": [
+        "white pepper",
+        "brown sugar",
+        "zucchini",
+        "baking soda",
+        "green pepper",
+        "italian seasoning",
+        "cinnamon"
+      ],
+      "max_minutes": 45,
+      "allergens": [
+        "celery"
+      ]
+    },
+    {
+      "id": 116,
+      "ingredients": [
+        "green bean",
+        "dry sherry",
+        "vanilla",
+        "coconut"
+      ],
+      "max_minutes": 45,
+      "allergens": []
+    },
+    {
+      "id": 117,
+      "ingredients": [
+        "cherry tomato",
+        "cooked chicken",
+        "mayonnaise",
+        "black bean",
+        "flour tortilla",
+        "cabbage",
+        "rice vinegar"
+      ],
+      "max_minutes": 30,
+      "allergens": [
+        "celery",
+        "mustard",
+        "sulphur-dioxide-and-sulphites"
+      ]
+    },
+    {
+      "id": 118,
+      "ingredients": [
+        "white wine",
+        "feta cheese",
+        "strawberry",
+        "sesame oil"
+      ],
+      "max_minutes": 15,
+      "allergens": [
+        "celery"
+      ]
+    },
+    {
+      "id": 119,
+      "ingredients": [
+        "broccoli",
+        "pineapple"
+      ],
+      "max_minutes": 15,
+      "allergens": [
+        "eggs",
+        "nuts",
+        "peanuts"
+      ]
+    },
+    {
+      "id": 120,
+      "ingredients": [
+        "walnut",
+        "mayonnaise",
+        "orange"
+      ],
+      "max_minutes": 30,
+      "allergens": [
+        "gluten",
+        "milk"
+      ]
+    },
+    {
+      "id": 121,
+      "ingredients": [
+        "black olive",
+        "green pepper",
+        "curry powder",
+        "baking soda",
+        "onion",
+        "apple",
+        "green onion"
+      ],
+      "max_minutes": 20,
+      "allergens": [
+        "sulphur-dioxide-and-sulphites"
+      ]
+    },
+    {
+      "id": 122,
+      "ingredients": [
+        "avocado",
+        "light corn syrup",
+        "powdered sugar",
+        "whipped topping",
+        "canola oil",
+        "cayenne pepper",
+        "cheese",
+        "black bean"
+      ],
+      "max_minutes": 15,
+      "allergens": [
+        "celery"
+      ]
+    },
+    {
+      "id": 123,
+      "ingredients": [
+        "dry mustard",
+        "parsley",
+        "cinnamon stick",
+        "rice",
+        "almond extract",
+        "corn",
+        "clove",
+        "monterey jack cheese"
+      ],
+      "max_minutes": 60,
+      "allergens": [
+        "crustaceans",
+        "sesame-seeds"
+      ]
+    },
+    {
+      "id": 124,
+      "ingredients": [
+        "sweet onion",
+        "egg",
+        "italian seasoning",
+        "red pepper flake",
+        "walnut",
+        "boneless skinless chicken breast",
+        "dried thyme"
+      ],
+      "max_minutes": 30,
+      "allergens": [
+        "nuts",
+        "peanuts"
+      ]
+    },
+    {
+      "id": 125,
+      "ingredients": [
+        "russet potato",
+        "monterey jack cheese",
+        "ground beef",
+        "cocoa",
+        "coconut milk",
+        "ham"
+      ],
+      "max_minutes": 10,
+      "allergens": []
+    },
+    {
+      "id": 126,
+      "ingredients": [
+        "white onion",
+        "cayenne pepper",
+        "kidney bean",
+        "bread"
+      ],
+      "max_minutes": 15,
+      "allergens": [
+        "peanuts"
+      ]
+    },
+    {
+      "id": 127,
+      "ingredients": [
+        "frozen pea",
+        "heavy cream",
+        "sesame seed",
+        "salsa",
+        "frozen spinach"
+      ],
+      "max_minutes": 120,
+      "allergens": []
+    },
+    {
+      "id": 128,
+      "ingredients": [
+        "ground cumin",
+        "butter"
+      ],
+      "max_minutes": 45,
+      "allergens": [
+        "milk"
+      ]
+    },
+    {
+      "id": 129,
+      "ingredients": [
+        "egg",
+        "whole wheat flour",
+        "sesame seed",
+        "ketchup"
+      ],
+      "max_minutes": 20,
+      "allergens": [
+        "celery",
+        "peanuts",
+        "sulphur-dioxide-and-sulphites"
+      ]
+    },
+    {
+      "id": 130,
+      "ingredients": [
+        "active dry yeast",
+        "soy sauce",
+        "carrot",
+        "white wine",
+        "shallot"
+      ],
+      "max_minutes": 120,
+      "allergens": []
+    },
+    {
+      "id": 131,
+      "ingredients": [
+        "pineapple",
+        "banana",
+        "cucumber",
+        "taco seasoning",
+        "whole wheat flour",
+        "cherry tomato",
+        "raisin",
+        "red pepper flake"
+      ],
+      "max_minutes": 120,
+      "allergens": [
+        "gluten",
+        "lupin",
+        "molluscs"
+      ]
+    },
+    {
+      "id": 132,
+      "ingredients": [
+        "green pepper",
+        "sour cream",
+        "evaporated milk",
+        "black bean",
+        "water",
+        "chili powder",
+        "red onion",
+        "cinnamon stick"
+      ],
+      "max_minutes": 45,
+      "allergens": [
+        "fish",
+        "peanuts",
+        "sesame-seeds"
+      ]
+    },
+    {
+      "id": 133,
+      "ingredients": [
+        "mayonnaise",
+        "chicken broth",
+        "white wine",
+        "pineapple"
+      ],
+      "max_minutes": 20,
+      "allergens": [
+        "mustard",
+        "peanuts"
+      ]
+    },
+    {
+      "id": 134,
+      "ingredients": [
+        "bacon",
+        "chicken",
+        "black bean",
+        "jalapeno pepper",
+        "plain yogurt"
+      ],
+      "max_minutes": 90,
+      "allergens": [
+        "lupin",
+        "molluscs"
+      ]
+    },
+    {
+      "id": 135,
+      "ingredients": [
+        "cayenne pepper",
+        "garlic salt",
+        "jalapeno pepper"
+      ],
+      "max_minutes": 10,
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "id": 136,
+      "ingredients": [
+        "half-and-half",
+        "clove",
+        "seasoning salt"
+      ],
+      "max_minutes": 20,
+      "allergens": [
+        "milk",
+        "molluscs",
+        "peanuts"
+      ]
+    },
+    {
+      "id": 137,
+      "ingredients": [
+        "lemon juice",
+        "evaporated milk",
+        "cocoa",
+        "white onion",
+        "milk",
+        "bell pepper",
+        "turmeric"
+      ],
+      "max_minutes": 60,
+      "allergens": [
+        "milk",
+        "sulphur-dioxide-and-sulphites"
+      ]
+    },
+    {
+      "id": 138,
+      "ingredients": [
+        "dried parsley",
+        "almond extract",
+        "ham"
+      ],
+      "max_minutes": 45,
+      "allergens": [
+        "lupin",
+        "sulphur-dioxide-and-sulphites"
+      ]
+    },
+    {
+      "id": 139,
+      "ingredients": [
+        "shortening",
+        "plum tomato",
+        "red bell pepper",
+        "sugar",
+        "corn",
+        "ice",
+        "sweet potato",
+        "shrimp"
+      ],
+      "max_minutes": 30,
+      "allergens": [
+        "celery",
+        "lupin",
+        "sesame-seeds"
+      ]
+    },
+    {
+      "id": 140,
+      "ingredients": [
+        "walnut",
+        "pecan"
+      ],
+      "max_minutes": 20,
+      "allergens": [
+        "milk",
+        "molluscs",
+        "nuts"
+      ]
+    },
+    {
+      "id": 141,
+      "ingredients": [
+        "heavy cream",
+        "beef broth",
+        "turmeric",
+        "cornstarch",
+        "onion powder",
+        "water",
+        "cooked chicken",
+        "vegetable oil"
+      ],
+      "max_minutes": 15,
+      "allergens": []
+    },
+    {
+      "id": 142,
+      "ingredients": [
+        "dried basil",
+        "soy sauce",
+        "bread"
+      ],
+      "max_minutes": 60,
+      "allergens": []
+    },
+    {
+      "id": 143,
+      "ingredients": [
+        "walnut",
+        "canola oil",
+        "breadcrumb",
+        "salt",
+        "carrot"
+      ],
+      "max_minutes": 15,
+      "allergens": [
+        "eggs",
+        "peanuts"
+      ]
+    },
+    {
+      "id": 144,
+      "ingredients": [
+        "flat leaf parsley",
+        "broccoli",
+        "chicken broth",
+        "ground coriander",
+        "celery"
+      ],
+      "max_minutes": 30,
+      "allergens": [
+        "eggs",
+        "lupin",
+        "nuts"
+      ]
+    },
+    {
+      "id": 145,
+      "ingredients": [
+        "parsley",
+        "apple"
+      ],
+      "max_minutes": 30,
+      "allergens": [
+        "molluscs"
+      ]
+    },
+    {
+      "id": 146,
+      "ingredients": [
+        "chicken broth",
+        "black bean",
+        "spinach",
+        "frozen pea",
+        "cilantro"
+      ],
+      "max_minutes": 15,
+      "allergens": []
+    },
+    {
+      "id": 147,
+      "ingredients": [
+        "sesame oil",
+        "spinach",
+        "cinnamon",
+        "whole wheat flour",
+        "rice",
+        "lemon juice",
+        "mustard"
+      ],
+      "max_minutes": 120,
+      "allergens": [
+        "crustaceans",
+        "sesame-seeds"
+      ]
+    },
+    {
+      "id": 148,
+      "ingredients": [
+        "rosemary",
+        "lemon"
+      ],
+      "max_minutes": 90,
+      "allergens": []
+    },
+    {
+      "id": 149,
+      "ingredients": [
+        "kidney bean",
+        "cooked chicken",
+        "plum tomato",
+        "hot sauce"
+      ],
+      "max_minutes": 90,
+      "allergens": []
+    },
+    {
+      "id": 150,
+      "ingredients": [
+        "green pepper",
+        "garlic",
+        "honey",
+        "cream of mushroom soup"
+      ],
+      "max_minutes": 45,
+      "allergens": [
+        "soybeans",
+        "sulphur-dioxide-and-sulphites"
+      ]
+    },
+    {
+      "id": 151,
+      "ingredients": [
+        "sour cream",
+        "light corn syrup",
+        "lime juice",
+        "shrimp",
+        "frozen pea"
+      ],
+      "max_minutes": 15,
+      "allergens": [
+        "crustaceans",
+        "nuts",
+        "peanuts"
+      ]
+    },
+    {
+      "id": 152,
+      "ingredients": [
+        "green bean",
+        "thyme",
+        "tomato paste",
+        "ice",
+        "chicken",
+        "seasoning salt",
+        "breadcrumb",
+        "bay leaf"
+      ],
+      "max_minutes": 20,
+      "allergens": [
+        "celery",
+        "gluten",
+        "mustard"
+      ]
+    },
+    {
+      "id": 153,
+      "ingredients": [
+        "red pepper flake",
+        "plum tomato",
+        "bread",
+        "zucchini",
+        "broccoli",
+        "peanut oil"
+      ],
+      "max_minutes": 45,
+      "allergens": [
+        "sesame-seeds"
+      ]
+    },
+    {
+      "id": 154,
+      "ingredients": [
+        "cherry tomato",
+        "sweet onion",
+        "whole wheat flour",
+        "nutmeg",
+        "rolled oat",
+        "cabbage",
+        "breadcrumb",
+        "thyme"
+      ],
+      "max_minutes": 45,
+      "allergens": []
+    },
+    {
+      "id": 155,
+      "ingredients": [
+        "sesame seed",
+        "hot sauce",
+        "salt",
+        "paprika",
+        "cream",
+        "bell pepper",
+        "lemon zest",
+        "cinnamon stick"
+      ],
+      "max_minutes": 60,
+      "allergens": []
+    },
+    {
+      "id": 156,
+      "ingredients": [
+        "lemon zest",
+        "red wine vinegar",
+        "dry sherry",
+        "spinach",
+        "evaporated milk",
+        "sesame oil",
+        "sesame seed"
+      ],
+      "max_minutes": 90,
+      "allergens": []
+    },
+    {
+      "id": 157,
+      "ingredients": [
+        "half-and-half",
+        "barbecue sauce",
+        "russet potato",
+        "dill"
+      ],
+      "max_minutes": 60,
+      "allergens": [
+        "celery",
+        "lupin",
+        "sulphur-dioxide-and-sulphites"
+      ]
+    },
+    {
+      "id": 158,
+      "ingredients": [
+        "white onion",
+        "balsamic vinegar",
+        "red pepper flake",
+        "allspice",
+        "garlic"
+      ],
+      "max_minutes": 60,
+      "allergens": [
+        "celery",
+        "molluscs",
+        "nuts"
+      ]
+    },
+    {
+      "id": 159,
+      "ingredients": [
+        "leek",
+        "ketchup"
+      ],
+      "max_minutes": 10,
+      "allergens": []
+    },
+    {
+      "id": 160,
+      "ingredients": [
+        "almond",
+        "half-and-half",
+        "mozzarella cheese",
+        "pineapple",
+        "raisin",
+        "leek",
+        "orange juice",
+        "salt"
+      ],
+      "max_minutes": 30,
+      "allergens": [
+        "celery"
+      ]
+    },
+    {
+      "id": 161,
+      "ingredients": [
+        "white wine",
+        "ground beef"
+      ],
+      "max_minutes": 10,
+      "allergens": [
+        "nuts",
+        "sulphur-dioxide-and-sulphites"
+      ]
+    },
+    {
+      "id": 162,
+      "ingredients": [
+        "mint",
+        "sour cream",
+        "chickpea",
+        "evaporated milk",
+        "feta cheese",
+        "cabbage"
+      ],
+      "max_minutes": 10,
+      "allergens": [
+        "crustaceans",
+        "eggs"
+      ]
+    },
+    {
+      "id": 163,
+      "ingredients": [
+        "corn",
+        "white wine",
+        "boneless skinless chicken breast",
+        "light corn syrup",
+        "tomato",
+        "sour cream",
+        "baking powder",
+        "active dry yeast"
+      ],
+      "max_minutes": 90,
+      "allergens": []
+    },
+    {
+      "id": 164,
+      "ingredients": [
+        "cucumber",
+        "orange",
+        "white onion"
+      ],
+      "max_minutes": 10,
+      "allergens": [
+        "lupin",
+        "milk"
+      ]
+    },
+    {
+      "id": 165,
+      "ingredients": [
+        "chickpea",
+        "cucumber",
+        "cornstarch",
+        "pepper",
+        "chive",
+        "breadcrumb"
+      ],
+      "max_minutes": 20,
+      "allergens": [
+        "mustard",
+        "peanuts"
+      ]
+    },
+    {
+      "id": 166,
+      "ingredients": [
+        "sesame seed",
+        "dried basil",
+        "pine nut"
+      ],
+      "max_minutes": 10,
+      "allergens": []
+    },
+    {
+      "id": 167,
+      "ingredients": [
+        "ground clove",
+        "broccoli",
+        "allspice",
+        "cucumber",
+        "flour tortilla"
+      ],
+      "max_minutes": 20,
+      "allergens": []
+    },
+    {
+      "id": 168,
+      "ingredients": [
+        "eggplant",
+        "carrot",
+        "ground cumin",
+        "half-and-half"
+      ],
+      "max_minutes": 30,
+      "allergens": [
+        "molluscs",
+        "sesame-seeds"
+      ]
+    },
+    {
+      "id": 169,
+      "ingredients": [
+        "sweet potato",
+        "powdered sugar",
+        "chili powder",
+        "canola oil",
+        "heavy cream",
+        "cream of chicken soup"
+      ],
+      "max_minutes": 45,
+      "allergens": []
+    },
+    {
+      "id": 170,
+      "ingredients": [
+        "potato",
+        "curry powder"
+      ],
+      "max_minutes": 90,
+      "allergens": []
+    },
+    {
+      "id": 171,
+      "ingredients": [
+        "strawberry",
+        "green onion",
+        "garlic",
+        "shrimp"
+      ],
+      "max_minutes": 15,
+      "allergens": [
+        "fish",
+        "mustard"
+      ]
+    },
+    {
+      "id": 172,
+      "ingredients": [
+        "cider vinegar",
+        "orange juice",
+        "baking soda"
+      ],
+      "max_minutes": 45,
+      "allergens": []
+    },
+    {
+      "id": 173,
+      "ingredients": [
+        "cooked chicken",
+        "baking powder",
+        "dried parsley",
+        "lime juice",
+        "sesame oil",
+        "green chilies",
+        "balsamic vinegar",
+        "oil"
+      ],
+      "max_minutes": 20,
+      "allergens": [
+        "fish"
+      ]
+    },
+    {
+      "id": 174,
+      "ingredients": [
+        "red pepper flake",
+        "russet potato",
+        "garlic powder",
+        "shortening",
+        "active dry yeast",
+        "dry sherry"
+      ],
+      "max_minutes": 120,
+      "allergens": [
+        "fish",
+        "sulphur-dioxide-and-sulphites"
+      ]
+    },
+    {
+      "id": 175,
+      "ingredients": [
+        "ground beef",
+        "buttermilk",
+        "avocado",
+        "cinnamon",
+        "swiss cheese",
+        "bell pepper",
+        "ginger",
+        "sweet potato"
+      ],
+      "max_minutes": 45,
+      "allergens": []
+    },
+    {
+      "id": 176,
+      "ingredients": [
+        "apple",
+        "lime juice",
+        "caper",
+        "banana",
+        "avocado",
+        "flour tortilla"
+      ],
+      "max_minutes": 10,
+      "allergens": [
+        "eggs",
+        "gluten"
+      ]
+    },
+    {
+      "id": 177,
+      "ingredients": [
+        "strawberry",
+        "kidney bean",
+        "sour cream",
+        "bacon",
+        "cocoa"
+      ],
+      "max_minutes": 15,
+      "allergens": [
+        "milk",
+        "peanuts"
+      ]
+    },
+    {
+      "id": 178,
+      "ingredients": [
+        "allspice",
+        "tomato sauce"
+      ],
+      "max_minutes": 45,
+      "allergens": [
+        "eggs",
+        "sesame-seeds"
+      ]
+    },
+    {
+      "id": 179,
+      "ingredients": [
+        "brown sugar",
+        "tomato",
+        "zucchini",
+        "barbecue sauce",
+        "beef broth",
+        "baking soda",
+        "worcestershire sauce",
+        "black olive"
+      ],
+      "max_minutes": 30,
+      "allergens": []
+    },
+    {
+      "id": 180,
+      "ingredients": [
+        "tomato sauce",
+        "worcestershire sauce"
+      ],
+      "max_minutes": 10,
+      "allergens": [
+        "crustaceans",
+        "gluten"
+      ]
+    },
+    {
+      "id": 181,
+      "ingredients": [
+        "lettuce",
+        "broccoli",
+        "russet potato",
+        "egg yolk",
+        "plain yogurt"
+      ],
+      "max_minutes": 30,
+      "allergens": []
+    },
+    {
+      "id": 182,
+      "ingredients": [
+        "chickpea",
+        "cornmeal",
+        "pine nut",
+        "cheese"
+      ],
+      "max_minutes": 120,
+      "allergens": [
+        "celery",
+        "peanuts",
+        "soybeans"
+      ]
+    },
+    {
+      "id": 183,
+      "ingredients": [
+        "buttermilk",
+        "worcestershire sauce",
+        "plain yogurt",
+        "orange juice"
+      ],
+      "max_minutes": 60,
+      "allergens": [
+        "crustaceans",
+        "mustard",
+        "soybeans"
+      ]
+    },
+    {
+      "id": 184,
+      "ingredients": [
+        "dry sherry",
+        "pineapple juice",
+        "egg",
+        "half-and-half",
+        "curry powder",
+        "russet potato",
+        "pepper"
+      ],
+      "max_minutes": 10,
+      "allergens": [
+        "eggs",
+        "molluscs",
+        "peanuts"
+      ]
+    },
+    {
+      "id": 185,
+      "ingredients": [
+        "garlic powder",
+        "kidney bean",
+        "dry sherry",
+        "rolled oat",
+        "soy sauce"
+      ],
+      "max_minutes": 45,
+      "allergens": []
+    },
+    {
+      "id": 186,
+      "ingredients": [
+        "spinach",
+        "lime juice",
+        "dry sherry"
+      ],
+      "max_minutes": 30,
+      "allergens": [
+        "fish",
+        "molluscs"
+      ]
+    },
+    {
+      "id": 187,
+      "ingredients": [
+        "garlic",
+        "soy sauce",
+        "milk",
+        "peanut oil",
+        "red wine",
+        "avocado",
+        "balsamic vinegar"
+      ],
+      "max_minutes": 20,
+      "allergens": [
+        "eggs",
+        "peanuts",
+        "soybeans"
+      ]
+    },
+    {
+      "id": 188,
+      "ingredients": [
+        "paprika",
+        "sweetened condensed milk",
+        "cream of mushroom soup",
+        "jalapeno pepper",
+        "ground beef",
+        "cocoa",
+        "frozen pea",
+        "half-and-half"
+      ],
+      "max_minutes": 45,
+      "allergens": [
+        "milk",
+        "mustard",
+        "sulphur-dioxide-and-sulphites"
+      ]
+    },
+    {
+      "id": 189,
+      "ingredients": [
+        "worcestershire sauce",
+        "parsley",
+        "dried basil",
+        "dried thyme",
+        "ground ginger"
+      ],
+      "max_minutes": 30,
+      "allergens": [
+        "gluten",
+        "lupin",
+        "soybeans"
+      ]
+    },
+    {
+      "id": 190,
+      "ingredients": [
+        "dijon mustard",
+        "splenda sugar substitute",
+        "peanut oil",
+        "almond",
+        "black bean",
+        "parsley",
+        "potato"
+      ],
+      "max_minutes": 45,
+      "allergens": [
+        "crustaceans"
+      ]
+    },
+    {
+      "id": 191,
+      "ingredients": [
+        "ground beef",
+        "red bell pepper",
+        "caper",
+        "ricotta cheese",
+        "lime juice"
+      ],
+      "max_minutes": 45,
+      "allergens": [
+        "celery",
+        "molluscs",
+        "sulphur-dioxide-and-sulphites"
+      ]
+    },
+    {
+      "id": 192,
+      "ingredients": [
+        "caper",
+        "zucchini",
+        "light corn syrup",
+        "baking soda"
+      ],
+      "max_minutes": 10,
+      "allergens": [
+        "soybeans",
+        "sulphur-dioxide-and-sulphites"
+      ]
+    },
+    {
+      "id": 193,
+      "ingredients": [
+        "lemon zest",
+        "cinnamon stick",
+        "tomato",
+        "pineapple juice",
+        "shortening"
+      ],
+      "max_minutes": 90,
+      "allergens": [
+        "crustaceans",
+        "milk"
+      ]
+    },
+    {
+      "id": 194,
+      "ingredients": [
+        "cinnamon stick",
+        "whipped topping"
+      ],
+      "max_minutes": 45,
+      "allergens": []
+    },
+    {
+      "id": 195,
+      "ingredients": [
+        "salt and pepper",
+        "lettuce",
+        "cilantro",
+        "hot sauce",
+        "shallot",
+        "cornmeal",
+        "tomato paste"
+      ],
+      "max_minutes": 30,
+      "allergens": [
+        "nuts",
+        "peanuts"
+      ]
+    },
+    {
+      "id": 196,
+      "ingredients": [
+        "sugar",
+        "chickpea",
+        "dried oregano",
+        "green pepper"
+      ],
+      "max_minutes": 45,
+      "allergens": [
+        "gluten",
+        "molluscs",
+        "mustard"
+      ]
+    },
+    {
+      "id": 197,
+      "ingredients": [
+        "pine nut",
+        "peanut oil",
+        "green onion",
+        "taco seasoning",
+        "black bean",
+        "ground cumin",
+        "oregano",
+        "dried basil"
+      ],
+      "max_minutes": 10,
+      "allergens": [
+        "milk"
+      ]
+    },
+    {
+      "id": 198,
+      "ingredients": [
+        "green bean",
+        "ground ginger"
+      ],
+      "max_minutes": 90,
+      "allergens": []
+    },
+    {
+      "id": 199,
+      "ingredients": [
+        "orange",
+        "salt",
+        "tomato",
+        "salt and pepper",
+        "onion",
+        "pine nut",
+        "black pepper"
+      ],
+      "max_minutes": 60,
+      "allergens": [
+        "celery"
+      ]
+    },
+    {
+      "id": 200,
+      "ingredients": [
+        "red pepper",
+        "pepper"
+      ],
+      "max_minutes": 10,
+      "allergens": []
+    }
+  ]
+}

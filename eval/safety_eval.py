@@ -1,6 +1,6 @@
 """Safety check for success criterion 1: no top-5 result may break a time or allergen rule.
 
-Run from the backend folder, once the app's code is on main and the search index is built:
+Run from the backend folder after the README setup steps (the search index must be built):
     uv run python ../eval/safety_eval.py
 
 It generates 200 queries with a fixed seed (2 to 8 of the 200 most common ingredients, a time
