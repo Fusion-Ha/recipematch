@@ -1,4 +1,4 @@
-"""Tests for the semantic search and the BM25 baseline on a few hand-written recipes.
+"""Tests for the semantic search and the BM25 baseline on a few small test recipes.
 
 No database and no model download: a small bag-of-words encoder stands in for the
 Sentence-Transformers model, and the texts are written here instead of read from the tables.

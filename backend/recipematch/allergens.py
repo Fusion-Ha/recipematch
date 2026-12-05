@@ -112,7 +112,7 @@ def load_taxonomy(path: Path) -> dict[str, list[str]]:
 def suggest(canonical: str, taxonomy: dict[str, list[str]]) -> list[str]:
     """Groups whose taxonomy name or synonym appears as whole words in the canonical name.
 
-    Only a starting point for the check by hand: it misses "flour" (gluten) and wrongly
+    Only a starting point for the check: it misses "flour" (gluten) and wrongly
     suggests milk for "peanut butter".
     """
     words = f" {canonical} "

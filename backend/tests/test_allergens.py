@@ -116,7 +116,7 @@ def test_suggest_matches_whole_words_only(tmp_path):
     assert suggest("soy sauce", taxonomy) == ["soybeans"]
     assert suggest("whole wheat flour", taxonomy) == ["gluten"]
     assert suggest("buckwheat", taxonomy) == []
-    # Suggestions are only a starting point: this one needs the check by hand.
+    # Suggestions are only a starting point: this one needs the check.
     assert suggest("peanut butter", taxonomy) == ["milk", "peanuts"]
 
 
