@@ -22,13 +22,13 @@ SearchFunction = Callable[[str, set[int], int], list[tuple[int, float]]]
 METHODS = {"semantic": embed_index.search, "bm25": bm25.search}
 
 RECIPE_SQL = """
-    SELECT r.id, r.name, r.effective_minutes,
+    SELECT r.id, r.name, COALESCE(r.effective_minutes, r.minutes),
            array_agg(i.canonical ORDER BY ri.position)
     FROM recipes r
     JOIN recipe_ingredients ri ON ri.recipe_id = r.id
     JOIN ingredients i ON i.id = ri.ingredient_id
     WHERE r.id = ANY(%s)
-    GROUP BY r.id, r.name, r.effective_minutes
+    GROUP BY r.id, r.name, r.effective_minutes, r.minutes
 """
 
 
@@ -56,7 +56,8 @@ def recommend(
 ) -> list[dict]:
     """Up to k recipes for the user's ingredients, best first.
 
-    Each result has id, name, minutes (the effective time the time rule checked), used (the
+    Each result has id, name, minutes (the effective time the time rule checked, or the listed
+    time before time_model predict has run), used (the
     recipe's ingredients the user has) and missing (the rest). method is "semantic" (FAISS) or
     "bm25" (the baseline); search_function replaces both, for tests. Raises ValueError for an
     unknown method, an unknown allergen code or max_minutes below 1.

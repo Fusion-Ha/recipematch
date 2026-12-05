@@ -25,8 +25,9 @@ backend/             Python package `recipematch` and its tests (uv project, Pyt
 frontend/            React (Vite) web page; Dockerfile and nginx.conf for its image
 data/lexicon/        checked word lists (synonyms.csv, allergen_lexicon.csv)
 data/models/         trained preparation-time model (time_model.joblib)
+docs/                labelling guidelines
 data/index/          search index and model copy built by embed_index (not committed)
-eval/results/        evaluation results
+eval/                evaluation scripts, queries, labels; eval/results/ holds the results
 docker-compose.yml   PostgreSQL 16 database, API and web page
 .env.example         configuration template
 ```
@@ -168,7 +169,7 @@ Both files change over time; the hashes identify the version used.
 
    ```powershell
    cd frontend
-   npm install
+   npm ci
    npm run dev
    ```
 

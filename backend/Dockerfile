@@ -13,5 +13,7 @@ COPY recipematch ./recipematch
 RUN uv sync --locked --no-dev
 
 ENV PATH="/app/backend/.venv/bin:$PATH"
+# The app runs offline: load the model copy in data/index and never contact the model hub.
+ENV HF_HUB_OFFLINE=1
 EXPOSE 8000
 CMD ["uvicorn", "recipematch.api:app", "--host", "0.0.0.0", "--port", "8000"]
