@@ -265,8 +265,9 @@ in `eval/`.
 
 | Evaluation | Command | Input | Result file |
 |---|---|---|---|
+| Safety: no top-5 result breaks a time or allergen rule (success criterion 1) | `uv run python ../eval/safety_eval.py` | 200 generated queries (fixed seed), the database and `data/lexicon/allergen_lexicon.csv` | `eval/results/safety.json` |
 | Time model (success criterion 3) | `uv run python -m recipematch.time_model score` | `data/models/time_model.joblib` | `eval/results/time_model.json` |
-| Ranking: semantic search against BM25 (criterion 2), step 1 | `uv run python ../eval/ndcg_eval.py pool` | `eval/queries/test_queries.jsonl` (50 hand-written queries) | `eval/labels/*.csv`, `eval/labels/pool.json` |
+| Ranking: semantic search against BM25 (criterion 2), step 1 | `uv run python ../eval/ndcg_eval.py pool` | `eval/queries/test_queries.jsonl` (50 test queries) | `eval/labels/*.csv`, `eval/labels/pool.json` |
 | Ranking, step 2 (after both people filled in the labels) | `uv run python ../eval/ndcg_eval.py score` | `eval/labels/abdulazeiz.csv`, `eval/labels/omar.csv` | `eval/results/ranking.json` |
 | Usefulness check | `uv run python ../eval/usefulness_check.py run` (one session per person), then `... summarize` | answers in `eval/usefulness/answers.csv` | `eval/results/usefulness.json` |
 

@@ -1,4 +1,4 @@
-"""Format check of the hand-written test queries. It only reports problems; it never changes
+"""Format check of the test queries. It only reports problems; it never changes
 the file and never suggests queries.
 
 Run from the backend folder:
