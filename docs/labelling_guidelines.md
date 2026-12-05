@@ -1,6 +1,7 @@
 # Labelling guidelines
 
-Draft for both of us to edit and agree on before anyone labels (then it is frozen).
+Final version: both labellers grade all their rows with this version and do not change it once
+labelling has started.
 
 ## Task
 
