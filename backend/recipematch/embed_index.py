@@ -28,6 +28,8 @@ from recipematch.config import load_settings
 from recipematch.db import connect
 
 MODEL_NAME = "all-MiniLM-L6-v2"
+# The Hugging Face revision used for the reported results, so a new download gets the same model.
+MODEL_REVISION = "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
 BATCH_SIZE = 256
 
 # An encoder turns a list of texts into a float32 matrix with one normalized row per text.
@@ -110,11 +112,12 @@ def save_index(semantic: SemanticIndex, folder: Path) -> None:
     np.save(folder / "recipe_ids.npy", semantic.recipe_ids)
 
 
-def load_model(source: str):
-    """Load a Sentence-Transformers model on the CPU (imported here: it is slow to import)."""
+def load_model(source: str, revision: str | None = None):
+    """Load a Sentence-Transformers model on the CPU (imported here: it is slow to import).
+    revision picks the Hugging Face version when source is a model name, not a folder."""
     from sentence_transformers import SentenceTransformer
 
-    return SentenceTransformer(source, device="cpu")
+    return SentenceTransformer(source, device="cpu", revision=revision)
 
 
 def load_index(folder: Path) -> SemanticIndex:
@@ -146,7 +149,7 @@ def main() -> None:
     started = time.time()
     with connect() as conn:
         recipe_ids, texts = recipe_texts(conn)
-    model = load_model(MODEL_NAME)
+    model = load_model(MODEL_NAME, MODEL_REVISION)
     semantic = build_index(recipe_ids, texts, sentence_encoder(model))
     folder = index_dir()
     save_index(semantic, folder)
