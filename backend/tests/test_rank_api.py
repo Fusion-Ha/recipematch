@@ -136,3 +136,9 @@ def test_missing_search_index_gives_503_with_the_build_command(client, monkeypat
     response = client.post("/recommend", json={"ingredients": ["egg"], "max_minutes": 30, "allergens": []})
     assert response.status_code == 503
     assert "embed_index" in response.json()["detail"]
+
+
+def test_minutes_fall_back_to_the_listed_time_before_predictions(recipes):
+    recipes.execute("UPDATE recipes SET effective_minutes = NULL")
+    results = recommend(recipes, ["chicken"], 30, [], search_function=everything_first)
+    assert [r["minutes"] for r in results] == [20, 30, 10]
