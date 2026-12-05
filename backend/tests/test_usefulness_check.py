@@ -30,3 +30,9 @@ def test_append_rows_writes_the_header_once(tmp_path):
     usefulness_check.append_rows(path, [row])
     lines = path.read_text(encoding="utf-8").splitlines()
     assert len(lines) == 3 and lines[0].startswith("participant,date")
+
+
+def test_summary_without_answers_exits_with_a_message(tmp_path, monkeypatch):
+    monkeypatch.setattr(usefulness_check, "ANSWERS_FILE", tmp_path / "answers.csv")
+    with pytest.raises(SystemExit, match="run at least one session"):
+        usefulness_check.run_summary()

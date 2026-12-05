@@ -69,3 +69,9 @@ def test_shared_agreement_uses_only_queries_1_to_10():
         "omar": {(1, 1): 0, (2, 1): 2, (3, 1): 1, (31, 1): 0},
     }
     assert ndcg_eval.shared_agreement(sheets) == pytest.approx(1.0)
+
+
+def test_a_pooled_recipe_without_a_label_gives_a_clear_error():
+    pool = {"1": {"10": {"semantic": 1, "bm25": None}}}
+    with pytest.raises(ValueError, match="have no label"):
+        ndcg_eval.score_queries(pool, {})

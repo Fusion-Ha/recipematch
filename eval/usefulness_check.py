@@ -20,6 +20,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import sys
 from datetime import date
 from pathlib import Path
 
@@ -130,6 +131,8 @@ def run_session() -> None:
 
 
 def run_summary() -> None:
+    if not ANSWERS_FILE.is_file():
+        sys.exit(f"error: no answers yet in {ANSWERS_FILE}; run at least one session first")
     summary = summarize_usefulness(ANSWERS_FILE)
     RESULTS_FILE.parent.mkdir(parents=True, exist_ok=True)
     RESULTS_FILE.write_text(json.dumps(summary, indent=2), encoding="utf-8")

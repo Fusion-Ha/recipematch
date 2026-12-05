@@ -157,7 +157,11 @@ def system_ranking(found: dict[str, dict], system: str) -> list[int]:
 
 
 def score_queries(pool: dict[str, dict], grades: dict[tuple[int, int], float]) -> dict[str, dict[int, float]]:
-    """NDCG@5 of each system for each query: {"semantic": {query_id: ndcg}, "bm25": {...}}."""
+    """NDCG@5 of each system for each query: {"semantic": {query_id: ndcg}, "bm25": {...}}.
+    Raises ValueError when a pooled recipe has no grade (a row was removed from a sheet)."""
+    ungraded = [(int(q), int(r)) for q, found in pool.items() for r in found if (int(q), int(r)) not in grades]
+    if ungraded:
+        raise ValueError(f"{len(ungraded)} pooled recipes have no label; first (query, recipe): {ungraded[0]}")
     scores: dict[str, dict[int, float]] = {"semantic": {}, "bm25": {}}
     for qid_text, found in pool.items():
         qid = int(qid_text)
