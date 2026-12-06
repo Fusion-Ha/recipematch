@@ -1,0 +1,201 @@
+line_id,recipe_id,position,ingredient_line,normalized_name,correct
+1,50538,7,eggs,egg,1
+2,129370,5,peanut butter,peanut butter,1
+3,210470,14,granulated sugar,sugar,1
+4,473412,3,yogurt starter,yogurt starter,1
+5,214749,5,fat-free cottage cheese,fat-free cottage cheese,1
+6,282784,9,mixed nuts,mixed nut,1
+7,403799,10,bay leaf,bay leaf,1
+8,474813,2,canola oil,canola oil,1
+9,43739,11,raisins,raisin,1
+10,421262,2,salt,salt,1
+11,91079,14,fresh garlic,garlic,1
+12,428018,9,dried parsley,dried parsley,1
+13,258771,4,sugar,sugar,1
+14,269414,10,carrots,carrot,1
+15,235805,1,milk,milk,1
+16,173111,5,roasted red pepper,roasted red pepper,1
+17,357969,10,butter,butter,1
+18,244136,1,elbow macaroni,elbow macaroni,1
+19,231489,9,baking powder,baking powder,1
+20,391970,5,vanilla,vanilla,1
+21,327000,3,celery,celery,1
+22,353982,12,garlic,garlic,1
+23,349299,1,hard-boiled eggs,hard-boiled egg,0
+24,205162,6,cinnamon,cinnamon,1
+25,338690,5,garlic,garlic,1
+26,351980,9,honey,honey,1
+27,251457,5,buttermilk,buttermilk,1
+28,182362,11,ground cinnamon,cinnamon,1
+29,97416,7,pepper,pepper,1
+30,2189,2,condensed milk,condensed milk,1
+31,265601,7,eggs,egg,1
+32,35101,8,hardboiled egg,hardboiled egg,0
+33,47128,4,cream cheese,cream cheese,1
+34,115580,3,navel oranges,navel orange,1
+35,377075,8,orange juice,orange juice,1
+36,41892,5,garlic,garlic,1
+37,186237,12,salt,salt,1
+38,7700,9,icing sugar,powdered sugar,1
+39,375941,7,dried basil,dried basil,1
+40,425440,7,ground nutmeg,nutmeg,1
+41,302704,5,mozzarella cheese,mozzarella cheese,1
+42,204871,3,chicken breast tenders,chicken breast tender,1
+43,299272,4,garlic clove,garlic,1
+44,126981,4,eggs,egg,1
+45,86276,7,tabasco sauce,hot sauce,1
+46,162646,10,salt,salt,1
+47,101813,3,baking soda,baking soda,1
+48,140842,16,cilantro,cilantro,1
+49,501080,1,pumpernickel bread,pumpernickel bread,1
+50,535371,1,almond flour,almond flour,1
+51,456354,5,worcestershire sauce,worcestershire sauce,1
+52,144522,4,garlic cloves,garlic,1
+53,370751,6,vidalia onions,sweet onion,1
+54,153201,1,butter beans,butter bean,1
+55,537175,5,salt,salt,1
+56,335790,3,cider vinegar,cider vinegar,1
+57,215575,6,green onions,green onion,1
+58,278073,4,whole wheat flour,whole wheat flour,1
+59,33372,7,fresh peaches,peach,1
+60,322768,20,flour,flour,1
+61,137955,11,ground coriander,ground coriander,1
+62,38566,7,oil,oil,1
+63,236331,1,sugar,sugar,1
+64,226752,2,dried oregano,dried oregano,1
+65,117188,6,"lime, juice and zest of",lime,1
+66,115749,1,orange,orange,1
+67,189640,4,celery ribs,celery,1
+68,58746,3,fresh lime juice,lime juice,1
+69,415533,4,canned pumpkin puree,canned pumpkin puree,1
+70,281538,6,chocolate syrup,chocolate syrup,1
+71,312328,10,brown sugar,brown sugar,1
+72,319013,2,chicken bouillon cube,chicken bouillon cube,0
+73,246750,5,onion,onion,1
+74,124594,10,butter,butter,1
+75,13398,3,salad oil,salad oil,1
+76,395460,5,mushrooms,mushroom,1
+77,316117,7,wonton wrapper,wonton wrapper,1
+78,149887,11,cinnamon,cinnamon,1
+79,147568,3,garlic clove,garlic,1
+80,191114,4,molasses,molasses,1
+81,173786,6,garlic,garlic,1
+82,39006,2,garlic cloves,garlic,1
+83,163342,3,lard,lard,1
+84,425442,8,unsalted butter,butter,1
+85,251057,5,cinnamon,cinnamon,1
+86,234793,6,mild green chili,mild green chili,1
+87,208590,1,olive oil,olive oil,1
+88,409330,2,brown sugar,brown sugar,1
+89,49466,4,black beans,black bean,1
+90,175266,5,black pepper,black pepper,1
+91,212037,3,baking powder,baking powder,1
+92,369553,3,water,water,1
+93,338133,2,old bay seasoning with garlic and herb,old bay seasoning with garlic and herb,1
+94,408960,2,salt,salt,1
+95,258374,4,blueberries,blueberry,1
+96,414826,3,green bell peppers,green pepper,1
+97,205228,7,beets,beet,1
+98,163040,10,lettuce leaves,lettuce,1
+99,446619,7,rosemary,rosemary,1
+100,220393,5,saltine crackers,saltine cracker,1
+101,104461,6,baking powder,baking powder,1
+102,393300,9,vanilla,vanilla,1
+103,172808,7,cake flour,cake flour,1
+104,239858,3,vanilla,vanilla,1
+105,454666,2,water,water,1
+106,503119,6,ground nutmeg,nutmeg,1
+107,199658,9,corn flake crumbs,corn flake crumb,1
+108,215293,7,salt,salt,1
+109,217471,6,ground cinnamon,cinnamon,1
+110,370775,6,cream of tartar,cream of tartar,1
+111,13608,2,mushroom,mushroom,1
+112,245667,3,beef bouillon cubes,beef bouillon cube,0
+113,91539,4,orange zest,orange zest,0
+114,347943,4,green onion,green onion,1
+115,54125,6,water,water,1
+116,377956,4,orange twist,orange twist,0
+117,22629,3,vegetable stock cubes,vegetable stock cube,0
+118,483145,1,american cheese,american cheese,1
+119,312693,3,kernel corn,kernel corn,1
+120,219752,5,curry powder,curry powder,1
+121,423263,5,bay leaf,bay leaf,1
+122,294300,1,butter,butter,1
+123,43709,17,lemon juice,lemon juice,1
+124,319518,3,blueberries,blueberry,1
+125,269845,3,evaporated milk,evaporated milk,1
+126,177168,2,salt,salt,1
+127,195212,6,margarine,margarine,1
+128,59286,11,banana,banana,1
+129,201135,6,herbs,herb,1
+130,421455,1,ground beef,ground beef,1
+131,93224,3,prepared mustard,mustard,1
+132,396610,8,velveeta cheese,velveeta cheese,1
+133,422638,7,half-and-half,half-and-half,1
+134,51631,3,whole green onions,whole green onion,0
+135,272249,6,milk,milk,1
+136,310472,3,lemon juice,lemon juice,1
+137,189347,5,egg,egg,1
+138,296319,4,onion,onion,1
+139,194865,5,margarine,margarine,1
+140,317940,1,splenda sugar blend for baking,splenda sugar blend for baking,1
+141,456446,11,allspice,allspice,1
+142,481075,8,parsley,parsley,1
+143,506893,15,milk,milk,1
+144,499661,13,flour tortillas,flour tortilla,1
+145,230408,3,sweetened condensed milk,sweetened condensed milk,1
+146,101636,15,guacamole,guacamole,1
+147,237490,4,smart beat fat free cheese,smart beat fat free cheese,1
+148,164872,12,habanero pepper,habanero pepper,1
+149,293940,15,parmesan cheese,parmesan cheese,1
+150,532977,13,nonstick cooking spray,cooking spray,1
+151,123994,8,pasta shells,pasta shell,1
+152,231670,5,vanilla essence,vanilla essence,1
+153,367853,3,lime,lime,1
+154,282627,9,thyme,thyme,1
+155,210215,4,pecans,pecan,1
+156,309308,4,eggs,egg,1
+157,199513,8,lipton onion soup mix,lipton onion soup mix,1
+158,370625,6,tomatillo,tomatillo,1
+159,421597,2,bananas,banana,1
+160,164814,5,black peppercorns,black peppercorn,1
+161,178768,6,egg white,egg white,1
+162,83305,10,salt and black pepper,salt and pepper,1
+163,118103,3,onion,onion,1
+164,385840,5,cayenne pepper,cayenne pepper,1
+165,108614,8,salt and pepper,salt and pepper,1
+166,6599,8,cinnamon,cinnamon,1
+167,16655,6,ham,ham,1
+168,62140,7,white chocolate,white chocolate,1
+169,286730,2,soymilk,soymilk,1
+170,419730,2,onion,onion,1
+171,256899,3,salt,salt,1
+172,481970,4,sugar,sugar,1
+173,189975,8,icing sugar,powdered sugar,1
+174,369952,2,chorizo sausage,chorizo sausage,1
+175,219604,6,reduced-sodium beef broth,reduced-sodium beef broth,1
+176,455023,3,fresh rosemary,rosemary,1
+177,204534,10,nuts,nut,1
+178,146017,15,salt,salt,1
+179,450315,9,vegetable oil,vegetable oil,1
+180,82189,5,salt and pepper,salt and pepper,1
+181,105041,2,cooked chicken breast,cooked chicken,0
+182,306369,1,rice wine vinegar,rice vinegar,1
+183,202779,9,potato,potato,1
+184,193592,1,olive oil,olive oil,1
+185,214498,4,anise extract,anise extract,1
+186,348462,3,breadcrumbs,breadcrumb,1
+187,382731,7,baking soda,baking soda,1
+188,208002,14,cinnamon,cinnamon,1
+189,372391,6,whole wheat flour,whole wheat flour,1
+190,179325,3,onions,onion,1
+191,236528,2,seedless cucumber,seedless cucumber,1
+192,290968,4,flour,flour,1
+193,438507,3,italian plum tomatoes,italian plum tomato,1
+194,16848,7,instant mashed potatoes,instant mashed potato,1
+195,385591,3,tomato paste,tomato paste,1
+196,116461,10,cornstarch,cornstarch,1
+197,128133,9,jalapeno pepper,jalapeno pepper,1
+198,189729,4,whipped cream,whipped cream,1
+199,446663,6,tomato paste,tomato paste,1
+200,374177,1,vegetable oil,vegetable oil,1

@@ -1,0 +1,54 @@
+{
+  "lines": 200,
+  "correct": 191,
+  "share_correct": 0.955,
+  "target": 0.9,
+  "target_met": true,
+  "marked_wrong": [
+    {
+      "line_id": 23,
+      "ingredient_line": "hard-boiled eggs",
+      "normalized_name": "hard-boiled egg"
+    },
+    {
+      "line_id": 32,
+      "ingredient_line": "hardboiled egg",
+      "normalized_name": "hardboiled egg"
+    },
+    {
+      "line_id": 72,
+      "ingredient_line": "chicken bouillon cube",
+      "normalized_name": "chicken bouillon cube"
+    },
+    {
+      "line_id": 112,
+      "ingredient_line": "beef bouillon cubes",
+      "normalized_name": "beef bouillon cube"
+    },
+    {
+      "line_id": 113,
+      "ingredient_line": "orange zest",
+      "normalized_name": "orange zest"
+    },
+    {
+      "line_id": 116,
+      "ingredient_line": "orange twist",
+      "normalized_name": "orange twist"
+    },
+    {
+      "line_id": 117,
+      "ingredient_line": "vegetable stock cubes",
+      "normalized_name": "vegetable stock cube"
+    },
+    {
+      "line_id": 134,
+      "ingredient_line": "whole green onions",
+      "normalized_name": "whole green onion"
+    },
+    {
+      "line_id": 181,
+      "ingredient_line": "cooked chicken breast",
+      "normalized_name": "cooked chicken"
+    }
+  ]
+}

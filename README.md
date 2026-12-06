@@ -269,7 +269,9 @@ in `eval/`.
 | Evaluation | Command | Input | Result file |
 |---|---|---|---|
 | Safety: no top-5 result breaks a time or allergen rule (success criterion 1) | `uv run python ../eval/safety_eval.py` | 200 generated queries (fixed seed), the database and `data/lexicon/allergen_lexicon.csv` | `eval/results/safety.json` |
-| Time model (success criterion 3) | `uv run python -m recipematch.time_model score` | `data/models/time_model.joblib` | `eval/results/time_model.json` |
+| Normalization: ingredient lines mapped to the correct name (success criterion 3), step 1 | `uv run python ../eval/normalization_eval.py sample` | 200 ingredient lines drawn from all recipes (fixed seed) | `eval/normalization/check.csv` |
+| Normalization, step 2 (after the `correct` column is filled in) | `uv run python ../eval/normalization_eval.py score` | `eval/normalization/check.csv` | `eval/results/normalization.json` |
+| Time model (optional extension) | `uv run python -m recipematch.time_model score` | `data/models/time_model.joblib` | `eval/results/time_model.json` |
 | Format check of the test queries | `uv run python ../eval/check_queries.py` | `eval/queries/test_queries.jsonl` | (prints problems only) |
 | Ranking: semantic search against BM25 (criterion 2), step 1 | `uv run python ../eval/ndcg_eval.py pool` | `eval/queries/test_queries.jsonl` (50 test queries) | `eval/labels/*.csv`, `eval/labels/pool.json` |
 | Ranking, step 2 (after both people filled in the labels) | `uv run python ../eval/ndcg_eval.py score` | `eval/labels/abdulazeiz.csv`, `eval/labels/omar.csv` | `eval/results/ranking.json` |
@@ -282,3 +284,8 @@ Each person grades the recipes 0 (poor), 1 (partial) or 2 (good) following
 `docs/labelling_guidelines.md`; queries 1 to 10 are graded by both (their agreement is
 reported as Cohen's kappa and their grades are averaged). NDCG@5 is computed per query and
 averaged for each system; the target is semantic at least 10% above BM25.
+
+How the normalization check works: 200 ingredient lines are drawn with seed 2026 from all
+2,096,572 lines of all recipes, so every line has the same chance. Each line is written with its
+normalized name, and a person marks the name 1 (correct) or 0 (wrong) following the rules at
+the top of `eval/normalization_eval.py`. The target is at least 90% correct.
