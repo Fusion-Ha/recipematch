@@ -4,7 +4,7 @@ Run from the backend folder, after the ingest:
     uv run python -m recipematch.normalize
 fills ingredients.canonical for every ingredient. With --check-list FILE it also writes the
 500 most common canonical names with their original spellings, for checking the synonym
-list by hand.
+list.
 
 Steps: lowercase; drop text in brackets and after the first comma ("lemon, juice of" ->
 "lemon"); drop amounts, units, sizes and preparation words; make the last word singular with
@@ -126,7 +126,7 @@ def load_synonyms(path: Path) -> dict[str, str]:
 
 @lru_cache(maxsize=1)
 def default_synonyms() -> dict[str, str]:
-    """The synonym list in data/lexicon; empty until the hand-checked file is added."""
+    """The synonym list in data/lexicon; empty until the checked file is added."""
     path = load_settings().lexicon_dir / SYNONYMS_FILE
     return load_synonyms(path) if path.is_file() else {}
 
@@ -200,7 +200,7 @@ def fetch_check_list(conn: psycopg.Connection, size: int = CHECK_LIST_SIZE) -> l
 
 def write_check_list(table: list[list[object]], path: Path) -> None:
     """Write the check list as CSV (UTF-8 with BOM so that Excel shows accents correctly).
-    The last two columns are filled in by hand during the synonym check."""
+    The last two columns are filled in during the synonym check."""
     with path.open("w", newline="", encoding="utf-8-sig") as file:
         writer = csv.writer(file)
         writer.writerow(["rank", "canonical", "recipes", "spellings", "same_as", "wrong_spellings"])

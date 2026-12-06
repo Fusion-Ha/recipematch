@@ -26,7 +26,7 @@ class Settings:
 
     @property
     def lexicon_dir(self) -> Path:
-        """Folder with the hand-checked word lists (committed to the repository)."""
+        """Folder with the checked word lists (committed to the repository)."""
         return self.data_dir / "lexicon"
 
 

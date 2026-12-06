@@ -26,6 +26,7 @@ frontend/            React (Vite) web page; Dockerfile and nginx.conf for its im
 data/lexicon/        checked word lists (synonyms.csv, allergen_lexicon.csv)
 data/models/         trained preparation-time model (time_model.joblib)
 docs/                labelling guidelines
+.github/workflows/   CI: tests, web page build and Docker image builds
 data/index/          search index and model copy built by embed_index (not committed)
 eval/                evaluation scripts, queries, labels; eval/results/ holds the results
 docker-compose.yml   PostgreSQL 16 database, API and web page
@@ -34,8 +35,8 @@ docker-compose.yml   PostgreSQL 16 database, API and web page
 
 ## Prerequisites
 
-- Tested on Windows 11 Home (build 26200) with Docker Desktop 29.9.3 (Compose v5.7.1, WSL 2),
-  uv 0.12.10 and Python 3.12.14.
+- Tested on Windows 11 Home (build 26300) with Docker Desktop 4.100.0 (Docker Engine 29.9.3,
+  Compose v5.7.1, WSL 2), uv 0.12.10 and Python 3.12.14.
 - Hardware used: AMD Ryzen AI 9 HX 370 (12 cores), 31 GB RAM. No GPU is needed.
 - Node.js (LTS, for example 26.13.1) is only needed to run the web page outside Docker; the
   Docker image builds the page itself.
@@ -143,7 +144,9 @@ Both files change over time; the hashes identify the version used.
    It encodes every recipe ("name. Ingredients: normalized names") with the Sentence-Transformers
    model `all-MiniLM-L6-v2` on the CPU and saves the FAISS index, the recipe ids and a copy of
    the model in `data/index/` (not committed), so the app runs offline afterwards. The first run
-   downloads the model (about 90 MB, internet needed once); encoding all recipes on the CPU
+   downloads the model from Hugging Face (`sentence-transformers/all-MiniLM-L6-v2`, revision
+   `1110a243fdf4706b3f48f1d95db1a4f5529b4d41`, fixed in `embed_index.py`; about 90 MB, internet
+   needed once); encoding all recipes on the CPU
    takes roughly 10 to 30 minutes, with no output until it finishes.
    Expected output: `recipes indexed: 231,636 ...`.
 
@@ -267,6 +270,7 @@ in `eval/`.
 |---|---|---|---|
 | Safety: no top-5 result breaks a time or allergen rule (success criterion 1) | `uv run python ../eval/safety_eval.py` | 200 generated queries (fixed seed), the database and `data/lexicon/allergen_lexicon.csv` | `eval/results/safety.json` |
 | Time model (success criterion 3) | `uv run python -m recipematch.time_model score` | `data/models/time_model.joblib` | `eval/results/time_model.json` |
+| Format check of the test queries | `uv run python ../eval/check_queries.py` | `eval/queries/test_queries.jsonl` | (prints problems only) |
 | Ranking: semantic search against BM25 (criterion 2), step 1 | `uv run python ../eval/ndcg_eval.py pool` | `eval/queries/test_queries.jsonl` (50 test queries) | `eval/labels/*.csv`, `eval/labels/pool.json` |
 | Ranking, step 2 (after both people filled in the labels) | `uv run python ../eval/ndcg_eval.py score` | `eval/labels/abdulazeiz.csv`, `eval/labels/omar.csv` | `eval/results/ranking.json` |
 | Usefulness check | `uv run python ../eval/usefulness_check.py run` (one session per person), then `... summarize` | answers in `eval/usefulness/answers.csv` | `eval/results/usefulness.json` |
