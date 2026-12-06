@@ -1,0 +1,26 @@
+participant,date,ingredients,max_minutes,allergens,rank,recipe_id,name,answer,reason
+1,2026-12-06,chicken breast; onion; garlic; yogurt; rice,60,,1,13782,lemon chicken and rice,n,because it requires a lot of other ingredients that i dont currently have
+1,2026-12-06,chicken breast; onion; garlic; yogurt; rice,60,,2,69799,island chicken and rice,n,too many ingredients that i also never used before
+1,2026-12-06,chicken breast; onion; garlic; yogurt; rice,60,,3,183395,chicken with peppers and onions,y,
+1,2026-12-06,chicken breast; onion; garlic; yogurt; rice,60,,4,127253,chicken   rice supper,y,
+1,2026-12-06,chicken breast; onion; garlic; yogurt; rice,60,,5,124039,onion y chicken and rice,y,
+2,2026-12-06,rice; chicken; tomato; zucchini; onion; carrots; parsley,30,,1,21106,green tomatoes   veggies,y,
+2,2026-12-06,rice; chicken; tomato; zucchini; onion; carrots; parsley,30,,2,195986,zucchini and tomato parmesan,y,
+2,2026-12-06,rice; chicken; tomato; zucchini; onion; carrots; parsley,30,,3,376654,marketplace vegetables,n,too many ingredients and takes a lot of time to order
+2,2026-12-06,rice; chicken; tomato; zucchini; onion; carrots; parsley,30,,4,365259,parsley carrots,y,
+2,2026-12-06,rice; chicken; tomato; zucchini; onion; carrots; parsley,30,,5,335095,zucchini carrot and parmesan sauce,n,more ingredients
+3,2026-12-06,white rice; salmon; mushroom cream; star anise; oil; black pepper; sea salt; potato; mozzerella cheese,35,,1,66196,that one stuff,n,didnt use any of my ingredients
+3,2026-12-06,white rice; salmon; mushroom cream; star anise; oil; black pepper; sea salt; potato; mozzerella cheese,35,,2,488570,salmon  sweet potato  and broccoli chowder,n,didnt want the onions in my meal
+3,2026-12-06,white rice; salmon; mushroom cream; star anise; oil; black pepper; sea salt; potato; mozzerella cheese,35,,3,429560,jalapeo cheddar potatoes,n,didnt use my main protein
+3,2026-12-06,white rice; salmon; mushroom cream; star anise; oil; black pepper; sea salt; potato; mozzerella cheese,35,,4,350188,mushroom and cranberry rice,n,added a lot of other ingredients
+3,2026-12-06,white rice; salmon; mushroom cream; star anise; oil; black pepper; sea salt; potato; mozzerella cheese,35,,5,138902,mexican potatoes with cheese sauce,n,still my main protein wasnt used
+4,2026-12-06,pasta; tomato sauce; salt; cream,40,,1,439517,tomato and cream pasta sauce,n,i wanted pasta
+4,2026-12-06,pasta; tomato sauce; salt; cream,40,,2,182103,basic cream sauce pasta,y,
+4,2026-12-06,pasta; tomato sauce; salt; cream,40,,3,48230,pasta with tomatoes  peas and cream,y,
+4,2026-12-06,pasta; tomato sauce; salt; cream,40,,4,10440,pasta with spicy sun dried tomato cream sauce,y,
+4,2026-12-06,pasta; tomato sauce; salt; cream,40,,5,96346,noodles and tomatoes,y,
+5,2026-12-06,chicken; rice; onion,60,,1,237250,onion rice,n,i wanted chicken
+5,2026-12-06,chicken; rice; onion,60,,2,325651,rice with tomatoes and onions,n,i wanted something with chicken
+5,2026-12-06,chicken; rice; onion,60,,3,455979,rice with onions  garlic and herbs,n,i wanted something with chicken
+5,2026-12-06,chicken; rice; onion,60,,4,3837,country rice,n,i wanted something with chicken
+5,2026-12-06,chicken; rice; onion,60,,5,348533,vegetable rice,n,i wanted something with chicken

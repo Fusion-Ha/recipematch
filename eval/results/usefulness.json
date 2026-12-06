@@ -1,0 +1,26 @@
+{
+  "participants": 5,
+  "answers": 25,
+  "yes_share": 0.4,
+  "yes_share_per_participant": {
+    "1": 0.6,
+    "2": 0.6,
+    "3": 0.0,
+    "4": 0.8,
+    "5": 0.0
+  },
+  "reasons_for_no": {
+    "i wanted something with chicken": 4,
+    "because it requires a lot of other ingredients that i dont currently have": 1,
+    "too many ingredients that i also never used before": 1,
+    "too many ingredients and takes a lot of time to order": 1,
+    "more ingredients": 1,
+    "didnt use any of my ingredients": 1,
+    "didnt want the onions in my meal": 1,
+    "didnt use my main protein": 1,
+    "added a lot of other ingredients": 1,
+    "still my main protein wasnt used": 1,
+    "i wanted pasta": 1,
+    "i wanted chicken": 1
+  }
+}
