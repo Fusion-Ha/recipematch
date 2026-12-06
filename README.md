@@ -51,14 +51,16 @@ uv python install 3.12
 ## Data
 
 The recipes come from the Kaggle dataset "Food.com Recipes and Interactions" (owner
-shuyangli94), downloaded on 2026-11-22. Download it and place `RAW_recipes.csv` in
+shuyangli94), downloaded on 2026-11-22:
+https://www.kaggle.com/datasets/shuyangli94/food-com-recipes-and-user-interactions.
+Download it (a free Kaggle account is needed), unzip it and place `RAW_recipes.csv` in
 `data/raw/` (this folder is not committed). Check that you have the same version:
 
 ```powershell
 Get-FileHash data\raw\RAW_recipes.csv -Algorithm SHA256
 ```
 
-Expected: `6A8136D1DA9E03396A9F52D72200B3FDDB8FE103F11E1496EFFCA30AC4E0539F` (231,637 recipes).
+Expected: `6A8136D1DA9E03396A9F52D72200B3FDDB8FE103F11E1496EFFCA30AC4E0539F` (231,637 rows).
 
 The 14 allergen groups and their English synonyms come from the Open Food Facts allergens
 taxonomy, downloaded on 2026-11-26. It is only needed for the allergen check list (see
